@@ -1,0 +1,2038 @@
+{
+  "chapter_id": "CH09",
+  "slug": "09_nature_weather_and_places",
+  "description": "自然・天気・季節・風景・旅先や屋外での出来事",
+  "total_words": 338,
+  "ngsl_count": 257,
+  "tsl_count": 81,
+  "words": [
+    {
+      "lemma": "mister",
+      "display": "mister",
+      "source": "TSL",
+      "rank": 1
+    },
+    {
+      "lemma": "recycle",
+      "display": "recycle",
+      "source": "TSL",
+      "rank": 109
+    },
+    {
+      "lemma": "sandwich",
+      "display": "sandwich",
+      "source": "TSL",
+      "rank": 112
+    },
+    {
+      "lemma": "rainy",
+      "display": "rainy",
+      "source": "TSL",
+      "rank": 235
+    },
+    {
+      "lemma": "worldwide",
+      "display": "worldwide",
+      "source": "TSL",
+      "rank": 253
+    },
+    {
+      "lemma": "garbage",
+      "display": "garbage",
+      "source": "TSL",
+      "rank": 279
+    },
+    {
+      "lemma": "pet",
+      "display": "pet",
+      "source": "TSL",
+      "rank": 301
+    },
+    {
+      "lemma": "trash",
+      "display": "trash",
+      "source": "TSL",
+      "rank": 385
+    },
+    {
+      "lemma": "windy",
+      "display": "windy",
+      "source": "TSL",
+      "rank": 387
+    },
+    {
+      "lemma": "excursion",
+      "display": "excursion",
+      "source": "TSL",
+      "rank": 463
+    },
+    {
+      "lemma": "informal",
+      "display": "informal",
+      "source": "TSL",
+      "rank": 499
+    },
+    {
+      "lemma": "kilometer",
+      "display": "kilometer",
+      "source": "TSL",
+      "rank": 500
+    },
+    {
+      "lemma": "misplace",
+      "display": "misplace",
+      "source": "TSL",
+      "rank": 504
+    },
+    {
+      "lemma": "tunnel",
+      "display": "tunnel",
+      "source": "TSL",
+      "rank": 511
+    },
+    {
+      "lemma": "zoo",
+      "display": "zoo",
+      "source": "TSL",
+      "rank": 514
+    },
+    {
+      "lemma": "mineral",
+      "display": "mineral",
+      "source": "TSL",
+      "rank": 527
+    },
+    {
+      "lemma": "dislike",
+      "display": "dislike",
+      "source": "TSL",
+      "rank": 544
+    },
+    {
+      "lemma": "headache",
+      "display": "headache",
+      "source": "TSL",
+      "rank": 547
+    },
+    {
+      "lemma": "takeover",
+      "display": "takeover",
+      "source": "TSL",
+      "rank": 555
+    },
+    {
+      "lemma": "wildlife",
+      "display": "wildlife",
+      "source": "TSL",
+      "rank": 560
+    },
+    {
+      "lemma": "facilitate",
+      "display": "facilitate",
+      "source": "TSL",
+      "rank": 573
+    },
+    {
+      "lemma": "unspecified",
+      "display": "unspecified",
+      "source": "TSL",
+      "rank": 590
+    },
+    {
+      "lemma": "harmful",
+      "display": "harmful",
+      "source": "TSL",
+      "rank": 602
+    },
+    {
+      "lemma": "nominate",
+      "display": "nominate",
+      "source": "TSL",
+      "rank": 608
+    },
+    {
+      "lemma": "rehearse",
+      "display": "rehearse",
+      "source": "TSL",
+      "rank": 615
+    },
+    {
+      "lemma": "seasonal",
+      "display": "seasonal",
+      "source": "TSL",
+      "rank": 618
+    },
+    {
+      "lemma": "culinary",
+      "display": "culinary",
+      "source": "TSL",
+      "rank": 629
+    },
+    {
+      "lemma": "earthquake",
+      "display": "earthquake",
+      "source": "TSL",
+      "rank": 632
+    },
+    {
+      "lemma": "lifetime",
+      "display": "lifetime",
+      "source": "TSL",
+      "rank": 637
+    },
+    {
+      "lemma": "plug",
+      "display": "plug",
+      "source": "TSL",
+      "rank": 644
+    },
+    {
+      "lemma": "irritate",
+      "display": "irritate",
+      "source": "TSL",
+      "rank": 682
+    },
+    {
+      "lemma": "locker",
+      "display": "locker",
+      "source": "TSL",
+      "rank": 683
+    },
+    {
+      "lemma": "compile",
+      "display": "compile",
+      "source": "TSL",
+      "rank": 705
+    },
+    {
+      "lemma": "drought",
+      "display": "drought",
+      "source": "TSL",
+      "rank": 712
+    },
+    {
+      "lemma": "insufficient",
+      "display": "insufficient",
+      "source": "TSL",
+      "rank": 722
+    },
+    {
+      "lemma": "pasta",
+      "display": "pasta",
+      "source": "TSL",
+      "rank": 730
+    },
+    {
+      "lemma": "compartment",
+      "display": "compartment",
+      "source": "TSL",
+      "rank": 756
+    },
+    {
+      "lemma": "faculty",
+      "display": "faculty",
+      "source": "TSL",
+      "rank": 767
+    },
+    {
+      "lemma": "humidity",
+      "display": "humidity",
+      "source": "TSL",
+      "rank": 777
+    },
+    {
+      "lemma": "repeatedly",
+      "display": "repeatedly",
+      "source": "TSL",
+      "rank": 787
+    },
+    {
+      "lemma": "environmentally",
+      "display": "environmentally",
+      "source": "TSL",
+      "rank": 818
+    },
+    {
+      "lemma": "lifestyle",
+      "display": "lifestyle",
+      "source": "TSL",
+      "rank": 829
+    },
+    {
+      "lemma": "organizational",
+      "display": "organizational",
+      "source": "TSL",
+      "rank": 833
+    },
+    {
+      "lemma": "snowy",
+      "display": "snowy",
+      "source": "TSL",
+      "rank": 839
+    },
+    {
+      "lemma": "sticker",
+      "display": "sticker",
+      "source": "TSL",
+      "rank": 841
+    },
+    {
+      "lemma": "cooler",
+      "display": "cooler",
+      "source": "TSL",
+      "rank": 855
+    },
+    {
+      "lemma": "dealership",
+      "display": "dealership",
+      "source": "TSL",
+      "rank": 857
+    },
+    {
+      "lemma": "dispose",
+      "display": "dispose",
+      "source": "TSL",
+      "rank": 860
+    },
+    {
+      "lemma": "unusually",
+      "display": "unusually",
+      "source": "TSL",
+      "rank": 882
+    },
+    {
+      "lemma": "whale",
+      "display": "whale",
+      "source": "TSL",
+      "rank": 884
+    },
+    {
+      "lemma": "wisely",
+      "display": "wisely",
+      "source": "TSL",
+      "rank": 885
+    },
+    {
+      "lemma": "flextime",
+      "display": "flextime",
+      "source": "TSL",
+      "rank": 911
+    },
+    {
+      "lemma": "inflate",
+      "display": "inflate",
+      "source": "TSL",
+      "rank": 920
+    },
+    {
+      "lemma": "modification",
+      "display": "modification",
+      "source": "TSL",
+      "rank": 926
+    },
+    {
+      "lemma": "reimbursement",
+      "display": "reimbursement",
+      "source": "TSL",
+      "rank": 941
+    },
+    {
+      "lemma": "reluctant",
+      "display": "reluctant",
+      "source": "TSL",
+      "rank": 943
+    },
+    {
+      "lemma": "thunderstorm",
+      "display": "thunderstorm",
+      "source": "TSL",
+      "rank": 951
+    },
+    {
+      "lemma": "condominium",
+      "display": "condominium",
+      "source": "TSL",
+      "rank": 965
+    },
+    {
+      "lemma": "fog",
+      "display": "fog",
+      "source": "TSL",
+      "rank": 983
+    },
+    {
+      "lemma": "heater",
+      "display": "heater",
+      "source": "TSL",
+      "rank": 988
+    },
+    {
+      "lemma": "hiker",
+      "display": "hiker",
+      "source": "TSL",
+      "rank": 990
+    },
+    {
+      "lemma": "personalize",
+      "display": "personalize",
+      "source": "TSL",
+      "rank": 1002
+    },
+    {
+      "lemma": "reunion",
+      "display": "reunion",
+      "source": "TSL",
+      "rank": 1008
+    },
+    {
+      "lemma": "archive",
+      "display": "archive",
+      "source": "TSL",
+      "rank": 1025
+    },
+    {
+      "lemma": "integral",
+      "display": "integral",
+      "source": "TSL",
+      "rank": 1056
+    },
+    {
+      "lemma": "interfere",
+      "display": "interfere",
+      "source": "TSL",
+      "rank": 1058
+    },
+    {
+      "lemma": "partial",
+      "display": "partial",
+      "source": "TSL",
+      "rank": 1067
+    },
+    {
+      "lemma": "pollute",
+      "display": "pollute",
+      "source": "TSL",
+      "rank": 1069
+    },
+    {
+      "lemma": "prescribe",
+      "display": "prescribe",
+      "source": "TSL",
+      "rank": 1070
+    },
+    {
+      "lemma": "rainfall",
+      "display": "rainfall",
+      "source": "TSL",
+      "rank": 1073
+    },
+    {
+      "lemma": "elevate",
+      "display": "elevate",
+      "source": "TSL",
+      "rank": 1129
+    },
+    {
+      "lemma": "getaway",
+      "display": "getaway",
+      "source": "TSL",
+      "rank": 1136
+    },
+    {
+      "lemma": "indirect",
+      "display": "indirect",
+      "source": "TSL",
+      "rank": 1141
+    },
+    {
+      "lemma": "monument",
+      "display": "monument",
+      "source": "TSL",
+      "rank": 1150
+    },
+    {
+      "lemma": "raincoat",
+      "display": "raincoat",
+      "source": "TSL",
+      "rank": 1165
+    },
+    {
+      "lemma": "scenery",
+      "display": "scenery",
+      "source": "TSL",
+      "rank": 1174
+    },
+    {
+      "lemma": "smartphone",
+      "display": "smartphone",
+      "source": "TSL",
+      "rank": 1178
+    },
+    {
+      "lemma": "erase",
+      "display": "erase",
+      "source": "TSL",
+      "rank": 1211
+    },
+    {
+      "lemma": "sunscreen",
+      "display": "sunscreen",
+      "source": "TSL",
+      "rank": 1230
+    },
+    {
+      "lemma": "wellness",
+      "display": "wellness",
+      "source": "TSL",
+      "rank": 1231
+    },
+    {
+      "lemma": "unplug",
+      "display": "unplug",
+      "source": "TSL",
+      "rank": 1249
+    },
+    {
+      "lemma": "and",
+      "display": "and",
+      "source": "NGSL",
+      "rank": 3
+    },
+    {
+      "lemma": "it",
+      "display": "it",
+      "source": "NGSL",
+      "rank": 9
+    },
+    {
+      "lemma": "all",
+      "display": "all",
+      "source": "NGSL",
+      "rank": 33
+    },
+    {
+      "lemma": "come",
+      "display": "come",
+      "source": "NGSL",
+      "rank": 65
+    },
+    {
+      "lemma": "could",
+      "display": "could",
+      "source": "NGSL",
+      "rank": 66
+    },
+    {
+      "lemma": "than",
+      "display": "than",
+      "source": "NGSL",
+      "rank": 69
+    },
+    {
+      "lemma": "give",
+      "display": "give",
+      "source": "NGSL",
+      "rank": 77
+    },
+    {
+      "lemma": "where",
+      "display": "where",
+      "source": "NGSL",
+      "rank": 86
+    },
+    {
+      "lemma": "even",
+      "display": "even",
+      "source": "NGSL",
+      "rank": 96
+    },
+    {
+      "lemma": "leave",
+      "display": "leave",
+      "source": "NGSL",
+      "rank": 126
+    },
+    {
+      "lemma": "little",
+      "display": "little",
+      "source": "NGSL",
+      "rank": 132
+    },
+    {
+      "lemma": "start",
+      "display": "start",
+      "source": "NGSL",
+      "rank": 136
+    },
+    {
+      "lemma": "end",
+      "display": "end",
+      "source": "NGSL",
+      "rank": 152
+    },
+    {
+      "lemma": "while",
+      "display": "while",
+      "source": "NGSL",
+      "rank": 155
+    },
+    {
+      "lemma": "world",
+      "display": "world",
+      "source": "NGSL",
+      "rank": 156
+    },
+    {
+      "lemma": "keep",
+      "display": "keep",
+      "source": "NGSL",
+      "rank": 177
+    },
+    {
+      "lemma": "few",
+      "display": "few",
+      "source": "NGSL",
+      "rank": 195
+    },
+    {
+      "lemma": "second",
+      "display": "second",
+      "source": "NGSL",
+      "rank": 226
+    },
+    {
+      "lemma": "happen",
+      "display": "happen",
+      "source": "NGSL",
+      "rank": 236
+    },
+    {
+      "lemma": "young",
+      "display": "young",
+      "source": "NGSL",
+      "rank": 238
+    },
+    {
+      "lemma": "person",
+      "display": "person",
+      "source": "NGSL",
+      "rank": 263
+    },
+    {
+      "lemma": "bad",
+      "display": "bad",
+      "source": "NGSL",
+      "rank": 268
+    },
+    {
+      "lemma": "possible",
+      "display": "possible",
+      "source": "NGSL",
+      "rank": 290
+    },
+    {
+      "lemma": "actually",
+      "display": "actually",
+      "source": "NGSL",
+      "rank": 291
+    },
+    {
+      "lemma": "yet",
+      "display": "yet",
+      "source": "NGSL",
+      "rank": 311
+    },
+    {
+      "lemma": "fall",
+      "display": "fall",
+      "source": "NGSL",
+      "rank": 320
+    },
+    {
+      "lemma": "matter",
+      "display": "matter",
+      "source": "NGSL",
+      "rank": 340
+    },
+    {
+      "lemma": "stay",
+      "display": "stay",
+      "source": "NGSL",
+      "rank": 345
+    },
+    {
+      "lemma": "stop",
+      "display": "stop",
+      "source": "NGSL",
+      "rank": 347
+    },
+    {
+      "lemma": "type",
+      "display": "type",
+      "source": "NGSL",
+      "rank": 389
+    },
+    {
+      "lemma": "activity",
+      "display": "activity",
+      "source": "NGSL",
+      "rank": 432
+    },
+    {
+      "lemma": "special",
+      "display": "special",
+      "source": "NGSL",
+      "rank": 443
+    },
+    {
+      "lemma": "sometimes",
+      "display": "sometimes",
+      "source": "NGSL",
+      "rank": 444
+    },
+    {
+      "lemma": "carry",
+      "display": "carry",
+      "source": "NGSL",
+      "rank": 446
+    },
+    {
+      "lemma": "bear",
+      "display": "bear",
+      "source": "NGSL",
+      "rank": 455
+    },
+    {
+      "lemma": "difficult",
+      "display": "difficult",
+      "source": "NGSL",
+      "rank": 470
+    },
+    {
+      "lemma": "claim",
+      "display": "claim",
+      "source": "NGSL",
+      "rank": 501
+    },
+    {
+      "lemma": "act",
+      "display": "act",
+      "source": "NGSL",
+      "rank": 515
+    },
+    {
+      "lemma": "industry",
+      "display": "industry",
+      "source": "NGSL",
+      "rank": 530
+    },
+    {
+      "lemma": "field",
+      "display": "field",
+      "source": "NGSL",
+      "rank": 540
+    },
+    {
+      "lemma": "security",
+      "display": "security",
+      "source": "NGSL",
+      "rank": 541
+    },
+    {
+      "lemma": "benefit",
+      "display": "benefit",
+      "source": "NGSL",
+      "rank": 543
+    },
+    {
+      "lemma": "usually",
+      "display": "usually",
+      "source": "NGSL",
+      "rank": 555
+    },
+    {
+      "lemma": "lie",
+      "display": "lie",
+      "source": "NGSL",
+      "rank": 582
+    },
+    {
+      "lemma": "animal",
+      "display": "animal",
+      "source": "NGSL",
+      "rank": 587
+    },
+    {
+      "lemma": "apply",
+      "display": "apply",
+      "source": "NGSL",
+      "rank": 611
+    },
+    {
+      "lemma": "feature",
+      "display": "feature",
+      "source": "NGSL",
+      "rank": 635
+    },
+    {
+      "lemma": "summer",
+      "display": "summer",
+      "source": "NGSL",
+      "rank": 654
+    },
+    {
+      "lemma": "park",
+      "display": "park",
+      "source": "NGSL",
+      "rank": 657
+    },
+    {
+      "lemma": "nature",
+      "display": "nature",
+      "source": "NGSL",
+      "rank": 666
+    },
+    {
+      "lemma": "section",
+      "display": "section",
+      "source": "NGSL",
+      "rank": 668
+    },
+    {
+      "lemma": "plant",
+      "display": "plant",
+      "source": "NGSL",
+      "rank": 671
+    },
+    {
+      "lemma": "whatever",
+      "display": "whatever",
+      "source": "NGSL",
+      "rank": 675
+    },
+    {
+      "lemma": "environment",
+      "display": "environment",
+      "source": "NGSL",
+      "rank": 712
+    },
+    {
+      "lemma": "depend",
+      "display": "depend",
+      "source": "NGSL",
+      "rank": 731
+    },
+    {
+      "lemma": "recognize",
+      "display": "recognize",
+      "source": "NGSL",
+      "rank": 733
+    },
+    {
+      "lemma": "tree",
+      "display": "tree",
+      "source": "NGSL",
+      "rank": 738
+    },
+    {
+      "lemma": "church",
+      "display": "church",
+      "source": "NGSL",
+      "rank": 744
+    },
+    {
+      "lemma": "season",
+      "display": "season",
+      "source": "NGSL",
+      "rank": 750
+    },
+    {
+      "lemma": "stuff",
+      "display": "stuff",
+      "source": "NGSL",
+      "rank": 752
+    },
+    {
+      "lemma": "card",
+      "display": "card",
+      "source": "NGSL",
+      "rank": 781
+    },
+    {
+      "lemma": "solution",
+      "display": "solution",
+      "source": "NGSL",
+      "rank": 788
+    },
+    {
+      "lemma": "natural",
+      "display": "natural",
+      "source": "NGSL",
+      "rank": 817
+    },
+    {
+      "lemma": "organize",
+      "display": "organize",
+      "source": "NGSL",
+      "rank": 824
+    },
+    {
+      "lemma": "energy",
+      "display": "energy",
+      "source": "NGSL",
+      "rank": 831
+    },
+    {
+      "lemma": "star",
+      "display": "star",
+      "source": "NGSL",
+      "rank": 846
+    },
+    {
+      "lemma": "box",
+      "display": "box",
+      "source": "NGSL",
+      "rank": 861
+    },
+    {
+      "lemma": "huge",
+      "display": "huge",
+      "source": "NGSL",
+      "rank": 862
+    },
+    {
+      "lemma": "cold",
+      "display": "cold",
+      "source": "NGSL",
+      "rank": 867
+    },
+    {
+      "lemma": "anyway",
+      "display": "anyway",
+      "source": "NGSL",
+      "rank": 893
+    },
+    {
+      "lemma": "dog",
+      "display": "dog",
+      "source": "NGSL",
+      "rank": 895
+    },
+    {
+      "lemma": "oil",
+      "display": "oil",
+      "source": "NGSL",
+      "rank": 898
+    },
+    {
+      "lemma": "resource",
+      "display": "resource",
+      "source": "NGSL",
+      "rank": 904
+    },
+    {
+      "lemma": "define",
+      "display": "define",
+      "source": "NGSL",
+      "rank": 930
+    },
+    {
+      "lemma": "professional",
+      "display": "professional",
+      "source": "NGSL",
+      "rank": 936
+    },
+    {
+      "lemma": "rock",
+      "display": "rock",
+      "source": "NGSL",
+      "rank": 965
+    },
+    {
+      "lemma": "sea",
+      "display": "sea",
+      "source": "NGSL",
+      "rank": 987
+    },
+    {
+      "lemma": "herself",
+      "display": "herself",
+      "source": "NGSL",
+      "rank": 996
+    },
+    {
+      "lemma": "suddenly",
+      "display": "suddenly",
+      "source": "NGSL",
+      "rank": 997
+    },
+    {
+      "lemma": "wind",
+      "display": "wind",
+      "source": "NGSL",
+      "rank": 1013
+    },
+    {
+      "lemma": "warm",
+      "display": "warm",
+      "source": "NGSL",
+      "rank": 1021
+    },
+    {
+      "lemma": "ride",
+      "display": "ride",
+      "source": "NGSL",
+      "rank": 1050
+    },
+    {
+      "lemma": "equipment",
+      "display": "equipment",
+      "source": "NGSL",
+      "rank": 1055
+    },
+    {
+      "lemma": "weather",
+      "display": "weather",
+      "source": "NGSL",
+      "rank": 1068
+    },
+    {
+      "lemma": "collect",
+      "display": "collect",
+      "source": "NGSL",
+      "rank": 1069
+    },
+    {
+      "lemma": "inform",
+      "display": "inform",
+      "source": "NGSL",
+      "rank": 1070
+    },
+    {
+      "lemma": "principle",
+      "display": "principle",
+      "source": "NGSL",
+      "rank": 1071
+    },
+    {
+      "lemma": "farm",
+      "display": "farm",
+      "source": "NGSL",
+      "rank": 1083
+    },
+    {
+      "lemma": "sentence",
+      "display": "sentence",
+      "source": "NGSL",
+      "rank": 1099
+    },
+    {
+      "lemma": "nobody",
+      "display": "nobody",
+      "source": "NGSL",
+      "rank": 1103
+    },
+    {
+      "lemma": "regular",
+      "display": "regular",
+      "source": "NGSL",
+      "rank": 1119
+    },
+    {
+      "lemma": "horse",
+      "display": "horse",
+      "source": "NGSL",
+      "rank": 1139
+    },
+    {
+      "lemma": "heat",
+      "display": "heat",
+      "source": "NGSL",
+      "rank": 1141
+    },
+    {
+      "lemma": "guide",
+      "display": "guide",
+      "source": "NGSL",
+      "rank": 1146
+    },
+    {
+      "lemma": "mistake",
+      "display": "mistake",
+      "source": "NGSL",
+      "rank": 1152
+    },
+    {
+      "lemma": "cool",
+      "display": "cool",
+      "source": "NGSL",
+      "rank": 1156
+    },
+    {
+      "lemma": "wave",
+      "display": "wave",
+      "source": "NGSL",
+      "rank": 1158
+    },
+    {
+      "lemma": "south",
+      "display": "south",
+      "source": "NGSL",
+      "rank": 1159
+    },
+    {
+      "lemma": "surround",
+      "display": "surround",
+      "source": "NGSL",
+      "rank": 1174
+    },
+    {
+      "lemma": "river",
+      "display": "river",
+      "source": "NGSL",
+      "rank": 1176
+    },
+    {
+      "lemma": "ball",
+      "display": "ball",
+      "source": "NGSL",
+      "rank": 1201
+    },
+    {
+      "lemma": "north",
+      "display": "north",
+      "source": "NGSL",
+      "rank": 1205
+    },
+    {
+      "lemma": "transport",
+      "display": "transport",
+      "source": "NGSL",
+      "rank": 1210
+    },
+    {
+      "lemma": "island",
+      "display": "island",
+      "source": "NGSL",
+      "rank": 1214
+    },
+    {
+      "lemma": "rain",
+      "display": "rain",
+      "source": "NGSL",
+      "rank": 1232
+    },
+    {
+      "lemma": "mountain",
+      "display": "mountain",
+      "source": "NGSL",
+      "rank": 1245
+    },
+    {
+      "lemma": "waste",
+      "display": "waste",
+      "source": "NGSL",
+      "rank": 1246
+    },
+    {
+      "lemma": "strength",
+      "display": "strength",
+      "source": "NGSL",
+      "rank": 1263
+    },
+    {
+      "lemma": "connect",
+      "display": "connect",
+      "source": "NGSL",
+      "rank": 1264
+    },
+    {
+      "lemma": "bird",
+      "display": "bird",
+      "source": "NGSL",
+      "rank": 1271
+    },
+    {
+      "lemma": "appreciate",
+      "display": "appreciate",
+      "source": "NGSL",
+      "rank": 1274
+    },
+    {
+      "lemma": "pleasure",
+      "display": "pleasure",
+      "source": "NGSL",
+      "rank": 1283
+    },
+    {
+      "lemma": "earth",
+      "display": "earth",
+      "source": "NGSL",
+      "rank": 1288
+    },
+    {
+      "lemma": "beach",
+      "display": "beach",
+      "source": "NGSL",
+      "rank": 1297
+    },
+    {
+      "lemma": "flower",
+      "display": "flower",
+      "source": "NGSL",
+      "rank": 1301
+    },
+    {
+      "lemma": "twice",
+      "display": "twice",
+      "source": "NGSL",
+      "rank": 1308
+    },
+    {
+      "lemma": "relatively",
+      "display": "relatively",
+      "source": "NGSL",
+      "rank": 1326
+    },
+    {
+      "lemma": "winter",
+      "display": "winter",
+      "source": "NGSL",
+      "rank": 1328
+    },
+    {
+      "lemma": "spring",
+      "display": "spring",
+      "source": "NGSL",
+      "rank": 1332
+    },
+    {
+      "lemma": "environmental",
+      "display": "environmental",
+      "source": "NGSL",
+      "rank": 1360
+    },
+    {
+      "lemma": "sun",
+      "display": "sun",
+      "source": "NGSL",
+      "rank": 1361
+    },
+    {
+      "lemma": "volume",
+      "display": "volume",
+      "source": "NGSL",
+      "rank": 1364
+    },
+    {
+      "lemma": "stone",
+      "display": "stone",
+      "source": "NGSL",
+      "rank": 1374
+    },
+    {
+      "lemma": "pack",
+      "display": "pack",
+      "source": "NGSL",
+      "rank": 1387
+    },
+    {
+      "lemma": "totally",
+      "display": "totally",
+      "source": "NGSL",
+      "rank": 1396
+    },
+    {
+      "lemma": "branch",
+      "display": "branch",
+      "source": "NGSL",
+      "rank": 1407
+    },
+    {
+      "lemma": "anybody",
+      "display": "anybody",
+      "source": "NGSL",
+      "rank": 1431
+    },
+    {
+      "lemma": "gold",
+      "display": "gold",
+      "source": "NGSL",
+      "rank": 1453
+    },
+    {
+      "lemma": "arrangement",
+      "display": "arrangement",
+      "source": "NGSL",
+      "rank": 1460
+    },
+    {
+      "lemma": "wood",
+      "display": "wood",
+      "source": "NGSL",
+      "rank": 1467
+    },
+    {
+      "lemma": "tough",
+      "display": "tough",
+      "source": "NGSL",
+      "rank": 1469
+    },
+    {
+      "lemma": "confidence",
+      "display": "confidence",
+      "source": "NGSL",
+      "rank": 1493
+    },
+    {
+      "lemma": "bond",
+      "display": "bond",
+      "source": "NGSL",
+      "rank": 1513
+    },
+    {
+      "lemma": "hole",
+      "display": "hole",
+      "source": "NGSL",
+      "rank": 1515
+    },
+    {
+      "lemma": "forest",
+      "display": "forest",
+      "source": "NGSL",
+      "rank": 1527
+    },
+    {
+      "lemma": "root",
+      "display": "root",
+      "source": "NGSL",
+      "rank": 1529
+    },
+    {
+      "lemma": "rank",
+      "display": "rank",
+      "source": "NGSL",
+      "rank": 1535
+    },
+    {
+      "lemma": "west",
+      "display": "west",
+      "source": "NGSL",
+      "rank": 1537
+    },
+    {
+      "lemma": "ice",
+      "display": "ice",
+      "source": "NGSL",
+      "rank": 1554
+    },
+    {
+      "lemma": "largely",
+      "display": "largely",
+      "source": "NGSL",
+      "rank": 1564
+    },
+    {
+      "lemma": "farmer",
+      "display": "farmer",
+      "source": "NGSL",
+      "rank": 1580
+    },
+    {
+      "lemma": "empty",
+      "display": "empty",
+      "source": "NGSL",
+      "rank": 1592
+    },
+    {
+      "lemma": "unique",
+      "display": "unique",
+      "source": "NGSL",
+      "rank": 1594
+    },
+    {
+      "lemma": "notion",
+      "display": "notion",
+      "source": "NGSL",
+      "rank": 1619
+    },
+    {
+      "lemma": "disappear",
+      "display": "disappear",
+      "source": "NGSL",
+      "rank": 1665
+    },
+    {
+      "lemma": "hill",
+      "display": "hill",
+      "source": "NGSL",
+      "rank": 1670
+    },
+    {
+      "lemma": "instruction",
+      "display": "instruction",
+      "source": "NGSL",
+      "rank": 1672
+    },
+    {
+      "lemma": "surely",
+      "display": "surely",
+      "source": "NGSL",
+      "rank": 1676
+    },
+    {
+      "lemma": "cat",
+      "display": "cat",
+      "source": "NGSL",
+      "rank": 1678
+    },
+    {
+      "lemma": "joint",
+      "display": "joint",
+      "source": "NGSL",
+      "rank": 1682
+    },
+    {
+      "lemma": "unable",
+      "display": "unable",
+      "source": "NGSL",
+      "rank": 1718
+    },
+    {
+      "lemma": "sky",
+      "display": "sky",
+      "source": "NGSL",
+      "rank": 1720
+    },
+    {
+      "lemma": "coast",
+      "display": "coast",
+      "source": "NGSL",
+      "rank": 1728
+    },
+    {
+      "lemma": "closely",
+      "display": "closely",
+      "source": "NGSL",
+      "rank": 1731
+    },
+    {
+      "lemma": "via",
+      "display": "via",
+      "source": "NGSL",
+      "rank": 1734
+    },
+    {
+      "lemma": "assistant",
+      "display": "assistant",
+      "source": "NGSL",
+      "rank": 1739
+    },
+    {
+      "lemma": "east",
+      "display": "east",
+      "source": "NGSL",
+      "rank": 1749
+    },
+    {
+      "lemma": "northern",
+      "display": "northern",
+      "source": "NGSL",
+      "rank": 1770
+    },
+    {
+      "lemma": "appoint",
+      "display": "appoint",
+      "source": "NGSL",
+      "rank": 1788
+    },
+    {
+      "lemma": "seed",
+      "display": "seed",
+      "source": "NGSL",
+      "rank": 1815
+    },
+    {
+      "lemma": "imply",
+      "display": "imply",
+      "source": "NGSL",
+      "rank": 1818
+    },
+    {
+      "lemma": "lake",
+      "display": "lake",
+      "source": "NGSL",
+      "rank": 1822
+    },
+    {
+      "lemma": "yellow",
+      "display": "yellow",
+      "source": "NGSL",
+      "rank": 1827
+    },
+    {
+      "lemma": "metal",
+      "display": "metal",
+      "source": "NGSL",
+      "rank": 1834
+    },
+    {
+      "lemma": "emphasize",
+      "display": "emphasize",
+      "source": "NGSL",
+      "rank": 1840
+    },
+    {
+      "lemma": "plastic",
+      "display": "plastic",
+      "source": "NGSL",
+      "rank": 1850
+    },
+    {
+      "lemma": "discipline",
+      "display": "discipline",
+      "source": "NGSL",
+      "rank": 1852
+    },
+    {
+      "lemma": "concentration",
+      "display": "concentration",
+      "source": "NGSL",
+      "rank": 1870
+    },
+    {
+      "lemma": "interaction",
+      "display": "interaction",
+      "source": "NGSL",
+      "rank": 1877
+    },
+    {
+      "lemma": "approximately",
+      "display": "approximately",
+      "source": "NGSL",
+      "rank": 1902
+    },
+    {
+      "lemma": "climate",
+      "display": "climate",
+      "source": "NGSL",
+      "rank": 1906
+    },
+    {
+      "lemma": "southern",
+      "display": "southern",
+      "source": "NGSL",
+      "rank": 1920
+    },
+    {
+      "lemma": "calculate",
+      "display": "calculate",
+      "source": "NGSL",
+      "rank": 1925
+    },
+    {
+      "lemma": "snow",
+      "display": "snow",
+      "source": "NGSL",
+      "rank": 1950
+    },
+    {
+      "lemma": "sequence",
+      "display": "sequence",
+      "source": "NGSL",
+      "rank": 1960
+    },
+    {
+      "lemma": "plain",
+      "display": "plain",
+      "source": "NGSL",
+      "rank": 1961
+    },
+    {
+      "lemma": "abandon",
+      "display": "abandon",
+      "source": "NGSL",
+      "rank": 1965
+    },
+    {
+      "lemma": "crucial",
+      "display": "crucial",
+      "source": "NGSL",
+      "rank": 1983
+    },
+    {
+      "lemma": "crop",
+      "display": "crop",
+      "source": "NGSL",
+      "rank": 1986
+    },
+    {
+      "lemma": "landscape",
+      "display": "landscape",
+      "source": "NGSL",
+      "rank": 1992
+    },
+    {
+      "lemma": "fault",
+      "display": "fault",
+      "source": "NGSL",
+      "rank": 1995
+    },
+    {
+      "lemma": "storm",
+      "display": "storm",
+      "source": "NGSL",
+      "rank": 1999
+    },
+    {
+      "lemma": "achievement",
+      "display": "achievement",
+      "source": "NGSL",
+      "rank": 2001
+    },
+    {
+      "lemma": "wing",
+      "display": "wing",
+      "source": "NGSL",
+      "rank": 2009
+    },
+    {
+      "lemma": "soil",
+      "display": "soil",
+      "source": "NGSL",
+      "rank": 2022
+    },
+    {
+      "lemma": "silver",
+      "display": "silver",
+      "source": "NGSL",
+      "rank": 2033
+    },
+    {
+      "lemma": "zone",
+      "display": "zone",
+      "source": "NGSL",
+      "rank": 2045
+    },
+    {
+      "lemma": "solid",
+      "display": "solid",
+      "source": "NGSL",
+      "rank": 2050
+    },
+    {
+      "lemma": "submit",
+      "display": "submit",
+      "source": "NGSL",
+      "rank": 2070
+    },
+    {
+      "lemma": "secondary",
+      "display": "secondary",
+      "source": "NGSL",
+      "rank": 2085
+    },
+    {
+      "lemma": "crew",
+      "display": "crew",
+      "source": "NGSL",
+      "rank": 2095
+    },
+    {
+      "lemma": "stare",
+      "display": "stare",
+      "source": "NGSL",
+      "rank": 2106
+    },
+    {
+      "lemma": "pace",
+      "display": "pace",
+      "source": "NGSL",
+      "rank": 2118
+    },
+    {
+      "lemma": "obligation",
+      "display": "obligation",
+      "source": "NGSL",
+      "rank": 2137
+    },
+    {
+      "lemma": "territory",
+      "display": "territory",
+      "source": "NGSL",
+      "rank": 2147
+    },
+    {
+      "lemma": "western",
+      "display": "western",
+      "source": "NGSL",
+      "rank": 2152
+    },
+    {
+      "lemma": "withdraw",
+      "display": "withdraw",
+      "source": "NGSL",
+      "rank": 2163
+    },
+    {
+      "lemma": "pollution",
+      "display": "pollution",
+      "source": "NGSL",
+      "rank": 2164
+    },
+    {
+      "lemma": "steel",
+      "display": "steel",
+      "source": "NGSL",
+      "rank": 2172
+    },
+    {
+      "lemma": "gradually",
+      "display": "gradually",
+      "source": "NGSL",
+      "rank": 2188
+    },
+    {
+      "lemma": "grass",
+      "display": "grass",
+      "source": "NGSL",
+      "rank": 2193
+    },
+    {
+      "lemma": "vegetable",
+      "display": "vegetable",
+      "source": "NGSL",
+      "rank": 2216
+    },
+    {
+      "lemma": "strip",
+      "display": "strip",
+      "source": "NGSL",
+      "rank": 2240
+    },
+    {
+      "lemma": "iron",
+      "display": "iron",
+      "source": "NGSL",
+      "rank": 2259
+    },
+    {
+      "lemma": "quantity",
+      "display": "quantity",
+      "source": "NGSL",
+      "rank": 2267
+    },
+    {
+      "lemma": "mature",
+      "display": "mature",
+      "source": "NGSL",
+      "rank": 2269
+    },
+    {
+      "lemma": "flood",
+      "display": "flood",
+      "source": "NGSL",
+      "rank": 2274
+    },
+    {
+      "lemma": "newly",
+      "display": "newly",
+      "source": "NGSL",
+      "rank": 2278
+    },
+    {
+      "lemma": "desert",
+      "display": "desert",
+      "source": "NGSL",
+      "rank": 2287
+    },
+    {
+      "lemma": "pleasant",
+      "display": "pleasant",
+      "source": "NGSL",
+      "rank": 2314
+    },
+    {
+      "lemma": "specify",
+      "display": "specify",
+      "source": "NGSL",
+      "rank": 2326
+    },
+    {
+      "lemma": "anticipate",
+      "display": "anticipate",
+      "source": "NGSL",
+      "rank": 2335
+    },
+    {
+      "lemma": "anxiety",
+      "display": "anxiety",
+      "source": "NGSL",
+      "rank": 2340
+    },
+    {
+      "lemma": "visual",
+      "display": "visual",
+      "source": "NGSL",
+      "rank": 2362
+    },
+    {
+      "lemma": "eastern",
+      "display": "eastern",
+      "source": "NGSL",
+      "rank": 2368
+    },
+    {
+      "lemma": "sand",
+      "display": "sand",
+      "source": "NGSL",
+      "rank": 2373
+    },
+    {
+      "lemma": "mess",
+      "display": "mess",
+      "source": "NGSL",
+      "rank": 2382
+    },
+    {
+      "lemma": "league",
+      "display": "league",
+      "source": "NGSL",
+      "rank": 2386
+    },
+    {
+      "lemma": "permission",
+      "display": "permission",
+      "source": "NGSL",
+      "rank": 2414
+    },
+    {
+      "lemma": "valley",
+      "display": "valley",
+      "source": "NGSL",
+      "rank": 2415
+    },
+    {
+      "lemma": "acceptable",
+      "display": "acceptable",
+      "source": "NGSL",
+      "rank": 2428
+    },
+    {
+      "lemma": "coal",
+      "display": "coal",
+      "source": "NGSL",
+      "rank": 2430
+    },
+    {
+      "lemma": "dust",
+      "display": "dust",
+      "source": "NGSL",
+      "rank": 2448
+    },
+    {
+      "lemma": "dedicate",
+      "display": "dedicate",
+      "source": "NGSL",
+      "rank": 2449
+    },
+    {
+      "lemma": "embarrass",
+      "display": "embarrass",
+      "source": "NGSL",
+      "rank": 2464
+    },
+    {
+      "lemma": "equation",
+      "display": "equation",
+      "source": "NGSL",
+      "rank": 2489
+    },
+    {
+      "lemma": "disagree",
+      "display": "disagree",
+      "source": "NGSL",
+      "rank": 2503
+    },
+    {
+      "lemma": "forever",
+      "display": "forever",
+      "source": "NGSL",
+      "rank": 2507
+    },
+    {
+      "lemma": "reliable",
+      "display": "reliable",
+      "source": "NGSL",
+      "rank": 2512
+    },
+    {
+      "lemma": "pig",
+      "display": "pig",
+      "source": "NGSL",
+      "rank": 2519
+    },
+    {
+      "lemma": "wooden",
+      "display": "wooden",
+      "source": "NGSL",
+      "rank": 2544
+    },
+    {
+      "lemma": "cow",
+      "display": "cow",
+      "source": "NGSL",
+      "rank": 2551
+    },
+    {
+      "lemma": "undergo",
+      "display": "undergo",
+      "source": "NGSL",
+      "rank": 2557
+    },
+    {
+      "lemma": "mere",
+      "display": "mere",
+      "source": "NGSL",
+      "rank": 2582
+    },
+    {
+      "lemma": "ski",
+      "display": "ski",
+      "source": "NGSL",
+      "rank": 2594
+    },
+    {
+      "lemma": "whisper",
+      "display": "whisper",
+      "source": "NGSL",
+      "rank": 2595
+    },
+    {
+      "lemma": "species",
+      "display": "species",
+      "source": "NGSL",
+      "rank": 2598
+    },
+    {
+      "lemma": "moon",
+      "display": "moon",
+      "source": "NGSL",
+      "rank": 2599
+    },
+    {
+      "lemma": "maker",
+      "display": "maker",
+      "source": "NGSL",
+      "rank": 2619
+    },
+    {
+      "lemma": "barely",
+      "display": "barely",
+      "source": "NGSL",
+      "rank": 2626
+    },
+    {
+      "lemma": "catalog",
+      "display": "catalog",
+      "source": "NGSL",
+      "rank": 2651
+    },
+    {
+      "lemma": "golden",
+      "display": "golden",
+      "source": "NGSL",
+      "rank": 2653
+    },
+    {
+      "lemma": "fence",
+      "display": "fence",
+      "source": "NGSL",
+      "rank": 2668
+    },
+    {
+      "lemma": "ocean",
+      "display": "ocean",
+      "source": "NGSL",
+      "rank": 2671
+    },
+    {
+      "lemma": "verb",
+      "display": "verb",
+      "source": "NGSL",
+      "rank": 2700
+    },
+    {
+      "lemma": "transportation",
+      "display": "transportation",
+      "source": "NGSL",
+      "rank": 2703
+    },
+    {
+      "lemma": "chase",
+      "display": "chase",
+      "source": "NGSL",
+      "rank": 2706
+    },
+    {
+      "lemma": "sheep",
+      "display": "sheep",
+      "source": "NGSL",
+      "rank": 2710
+    },
+    {
+      "lemma": "reasonably",
+      "display": "reasonably",
+      "source": "NGSL",
+      "rank": 2718
+    },
+    {
+      "lemma": "shore",
+      "display": "shore",
+      "source": "NGSL",
+      "rank": 2737
+    },
+    {
+      "lemma": "excitement",
+      "display": "excitement",
+      "source": "NGSL",
+      "rank": 2741
+    },
+    {
+      "lemma": "sigh",
+      "display": "sigh",
+      "source": "NGSL",
+      "rank": 2742
+    },
+    {
+      "lemma": "athlete",
+      "display": "athlete",
+      "source": "NGSL",
+      "rank": 2759
+    },
+    {
+      "lemma": "autumn",
+      "display": "autumn",
+      "source": "NGSL",
+      "rank": 2792
+    },
+    {
+      "lemma": "solar",
+      "display": "solar",
+      "source": "NGSL",
+      "rank": 2796
+    },
+    {
+      "lemma": "rose",
+      "display": "rose",
+      "source": "NGSL",
+      "rank": 2798
+    },
+    {
+      "lemma": "noun",
+      "display": "noun",
+      "source": "NGSL",
+      "rank": 2799
+    }
+  ]
+}

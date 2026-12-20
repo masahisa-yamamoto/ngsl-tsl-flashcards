@@ -1,0 +1,110 @@
+[
+  {
+    "chapter_id": "CH01",
+    "slug": "01_workplace_and_ambition",
+    "description": "職場のリアル・キャリア・交渉・会議の駆け引き",
+    "total": 339,
+    "ngsl": 206,
+    "tsl": 133,
+    "file": "data/word_groups/01_workplace_and_ambition.json"
+  },
+  {
+    "chapter_id": "CH02",
+    "slug": "02_money_markets_and_deals",
+    "description": "お金・商談・契約・買い物・失敗した投資や掘り出し物",
+    "total": 339,
+    "ngsl": 229,
+    "tsl": 110,
+    "file": "data/word_groups/02_money_markets_and_deals.json"
+  },
+  {
+    "chapter_id": "CH03",
+    "slug": "03_travel_transit_and_escapes",
+    "description": "旅・空港・ホテル・交通トラブル・出張先のハプニング",
+    "total": 339,
+    "ngsl": 209,
+    "tsl": 130,
+    "file": "data/word_groups/03_travel_transit_and_escapes.json"
+  },
+  {
+    "chapter_id": "CH04",
+    "slug": "04_food_home_and_daily_life",
+    "description": "食卓・カフェ・暮らし・近所づきあい・ちょっとした日常劇",
+    "total": 338,
+    "ngsl": 236,
+    "tsl": 102,
+    "file": "data/word_groups/04_food_home_and_daily_life.json"
+  },
+  {
+    "chapter_id": "CH05",
+    "slug": "05_relationships_and_emotions",
+    "description": "人間関係・恋愛・友情・家族・本音とすれ違い",
+    "total": 338,
+    "ngsl": 254,
+    "tsl": 84,
+    "file": "data/word_groups/05_relationships_and_emotions.json"
+  },
+  {
+    "chapter_id": "CH06",
+    "slug": "06_city_society_and_law",
+    "description": "都市生活・ニュース・法律・ルール・社会の皮肉",
+    "total": 338,
+    "ngsl": 246,
+    "tsl": 92,
+    "file": "data/word_groups/06_city_society_and_law.json"
+  },
+  {
+    "chapter_id": "CH07",
+    "slug": "07_tech_media_and_communication",
+    "description": "IT・情報・メディア・SNS的やりとり・連絡の行き違い",
+    "total": 338,
+    "ngsl": 247,
+    "tsl": 91,
+    "file": "data/word_groups/07_tech_media_and_communication.json"
+  },
+  {
+    "chapter_id": "CH08",
+    "slug": "08_health_body_and_habits",
+    "description": "健康・運動・医療・ストレス・生活習慣の気づき",
+    "total": 338,
+    "ngsl": 253,
+    "tsl": 85,
+    "file": "data/word_groups/08_health_body_and_habits.json"
+  },
+  {
+    "chapter_id": "CH09",
+    "slug": "09_nature_weather_and_places",
+    "description": "自然・天気・季節・風景・旅先や屋外での出来事",
+    "total": 338,
+    "ngsl": 257,
+    "tsl": 81,
+    "file": "data/word_groups/09_nature_weather_and_places.json"
+  },
+  {
+    "chapter_id": "CH10",
+    "slug": "10_learning_arts_and_ideas",
+    "description": "学び・芸術・読書・創作・知的好奇心とユーモア",
+    "total": 338,
+    "ngsl": 281,
+    "tsl": 57,
+    "file": "data/word_groups/10_learning_arts_and_ideas.json"
+  },
+  {
+    "chapter_id": "CH11",
+    "slug": "11_conflict_risk_and_turning_points",
+    "description": "危機・決断・ミステリー・逆転劇・人生の転機",
+    "total": 338,
+    "ngsl": 232,
+    "tsl": 106,
+    "file": "data/word_groups/11_conflict_risk_and_turning_points.json"
+  },
+  {
+    "chapter_id": "CH12",
+    "slug": "12_reflection_wit_and_human_nature",
+    "description": "人生訓・皮肉・観察眼・会話の妙・余韻の残る一言",
+    "total": 338,
+    "ngsl": 159,
+    "tsl": 179,
+    "file": "data/word_groups/12_reflection_wit_and_human_nature.json"
+  }
+]

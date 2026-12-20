@@ -1,0 +1,23 @@
+# Large / generated binary artifacts (audio & Anki packages)
+# These are excluded for size and TTS redistribution reasons; rebuild locally via scripts.
+output/*.apkg
+output/media/
+output/media_cache/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# Temp & editor / OS files
+*.tmp
+*.tmp.mp3
+.env
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

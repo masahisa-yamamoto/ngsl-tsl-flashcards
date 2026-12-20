@@ -1,0 +1,2044 @@
+{
+  "chapter_id": "CH03",
+  "slug": "03_travel_transit_and_escapes",
+  "description": "旅・空港・ホテル・交通トラブル・出張先のハプニング",
+  "total_words": 339,
+  "ngsl_count": 209,
+  "tsl_count": 130,
+  "words": [
+    {
+      "lemma": "vacation",
+      "display": "vacation",
+      "source": "TSL",
+      "rank": 2
+    },
+    {
+      "lemma": "airport",
+      "display": "airport",
+      "source": "TSL",
+      "rank": 5
+    },
+    {
+      "lemma": "reservation",
+      "display": "reservation",
+      "source": "TSL",
+      "rank": 7
+    },
+    {
+      "lemma": "lobby",
+      "display": "lobby",
+      "source": "TSL",
+      "rank": 24
+    },
+    {
+      "lemma": "fare",
+      "display": "fare",
+      "source": "TSL",
+      "rank": 32
+    },
+    {
+      "lemma": "traveler",
+      "display": "traveler",
+      "source": "TSL",
+      "rank": 34
+    },
+    {
+      "lemma": "subway",
+      "display": "subway",
+      "source": "TSL",
+      "rank": 36
+    },
+    {
+      "lemma": "luggage",
+      "display": "luggage",
+      "source": "TSL",
+      "rank": 37
+    },
+    {
+      "lemma": "shipment",
+      "display": "shipment",
+      "source": "TSL",
+      "rank": 38
+    },
+    {
+      "lemma": "bicycle",
+      "display": "bicycle",
+      "source": "TSL",
+      "rank": 49
+    },
+    {
+      "lemma": "garage",
+      "display": "garage",
+      "source": "TSL",
+      "rank": 57
+    },
+    {
+      "lemma": "suitcase",
+      "display": "suitcase",
+      "source": "TSL",
+      "rank": 62
+    },
+    {
+      "lemma": "destination",
+      "display": "destination",
+      "source": "TSL",
+      "rank": 63
+    },
+    {
+      "lemma": "depart",
+      "display": "depart",
+      "source": "TSL",
+      "rank": 76
+    },
+    {
+      "lemma": "passport",
+      "display": "passport",
+      "source": "TSL",
+      "rank": 84
+    },
+    {
+      "lemma": "cabinet",
+      "display": "cabinet",
+      "source": "TSL",
+      "rank": 87
+    },
+    {
+      "lemma": "cruise",
+      "display": "cruise",
+      "source": "TSL",
+      "rank": 103
+    },
+    {
+      "lemma": "departure",
+      "display": "departure",
+      "source": "TSL",
+      "rank": 113
+    },
+    {
+      "lemma": "aisle",
+      "display": "aisle",
+      "source": "TSL",
+      "rank": 138
+    },
+    {
+      "lemma": "itinerary",
+      "display": "itinerary",
+      "source": "TSL",
+      "rank": 146
+    },
+    {
+      "lemma": "baggage",
+      "display": "baggage",
+      "source": "TSL",
+      "rank": 152
+    },
+    {
+      "lemma": "highway",
+      "display": "highway",
+      "source": "TSL",
+      "rank": 161
+    },
+    {
+      "lemma": "innovative",
+      "display": "innovative",
+      "source": "TSL",
+      "rank": 172
+    },
+    {
+      "lemma": "commuter",
+      "display": "commuter",
+      "source": "TSL",
+      "rank": 176
+    },
+    {
+      "lemma": "announcer",
+      "display": "announcer",
+      "source": "TSL",
+      "rank": 185
+    },
+    {
+      "lemma": "terminal",
+      "display": "terminal",
+      "source": "TSL",
+      "rank": 193
+    },
+    {
+      "lemma": "weekday",
+      "display": "weekday",
+      "source": "TSL",
+      "rank": 194
+    },
+    {
+      "lemma": "ink",
+      "display": "ink",
+      "source": "TSL",
+      "rank": 198
+    },
+    {
+      "lemma": "headquarter",
+      "display": "headquarter",
+      "source": "TSL",
+      "rank": 203
+    },
+    {
+      "lemma": "stationery",
+      "display": "stationery",
+      "source": "TSL",
+      "rank": 205
+    },
+    {
+      "lemma": "accommodate",
+      "display": "accommodate",
+      "source": "TSL",
+      "rank": 217
+    },
+    {
+      "lemma": "commute",
+      "display": "commute",
+      "source": "TSL",
+      "rank": 220
+    },
+    {
+      "lemma": "trainer",
+      "display": "trainer",
+      "source": "TSL",
+      "rank": 228
+    },
+    {
+      "lemma": "availability",
+      "display": "availability",
+      "source": "TSL",
+      "rank": 229
+    },
+    {
+      "lemma": "trainee",
+      "display": "trainee",
+      "source": "TSL",
+      "rank": 237
+    },
+    {
+      "lemma": "unhappy",
+      "display": "unhappy",
+      "source": "TSL",
+      "rank": 239
+    },
+    {
+      "lemma": "lately",
+      "display": "lately",
+      "source": "TSL",
+      "rank": 248
+    },
+    {
+      "lemma": "exclusive",
+      "display": "exclusive",
+      "source": "TSL",
+      "rank": 256
+    },
+    {
+      "lemma": "bookstore",
+      "display": "bookstore",
+      "source": "TSL",
+      "rank": 263
+    },
+    {
+      "lemma": "duration",
+      "display": "duration",
+      "source": "TSL",
+      "rank": 266
+    },
+    {
+      "lemma": "lounge",
+      "display": "lounge",
+      "source": "TSL",
+      "rank": 267
+    },
+    {
+      "lemma": "calculator",
+      "display": "calculator",
+      "source": "TSL",
+      "rank": 276
+    },
+    {
+      "lemma": "cab",
+      "display": "cab",
+      "source": "TSL",
+      "rank": 283
+    },
+    {
+      "lemma": "correspondence",
+      "display": "correspondence",
+      "source": "TSL",
+      "rank": 284
+    },
+    {
+      "lemma": "anniversary",
+      "display": "anniversary",
+      "source": "TSL",
+      "rank": 288
+    },
+    {
+      "lemma": "occupancy",
+      "display": "occupancy",
+      "source": "TSL",
+      "rank": 293
+    },
+    {
+      "lemma": "urgent",
+      "display": "urgent",
+      "source": "TSL",
+      "rank": 296
+    },
+    {
+      "lemma": "cabin",
+      "display": "cabin",
+      "source": "TSL",
+      "rank": 304
+    },
+    {
+      "lemma": "congratulation",
+      "display": "congratulation",
+      "source": "TSL",
+      "rank": 310
+    },
+    {
+      "lemma": "behalf",
+      "display": "behalf",
+      "source": "TSL",
+      "rank": 317
+    },
+    {
+      "lemma": "minimize",
+      "display": "minimize",
+      "source": "TSL",
+      "rank": 318
+    },
+    {
+      "lemma": "sightsee",
+      "display": "sightsee",
+      "source": "TSL",
+      "rank": 325
+    },
+    {
+      "lemma": "booklet",
+      "display": "booklet",
+      "source": "TSL",
+      "rank": 351
+    },
+    {
+      "lemma": "frustrate",
+      "display": "frustrate",
+      "source": "TSL",
+      "rank": 354
+    },
+    {
+      "lemma": "plumber",
+      "display": "plumber",
+      "source": "TSL",
+      "rank": 359
+    },
+    {
+      "lemma": "deduction",
+      "display": "deduction",
+      "source": "TSL",
+      "rank": 363
+    },
+    {
+      "lemma": "efficiently",
+      "display": "efficiently",
+      "source": "TSL",
+      "rank": 366
+    },
+    {
+      "lemma": "interrupt",
+      "display": "interrupt",
+      "source": "TSL",
+      "rank": 370
+    },
+    {
+      "lemma": "broker",
+      "display": "broker",
+      "source": "TSL",
+      "rank": 379
+    },
+    {
+      "lemma": "cancellation",
+      "display": "cancellation",
+      "source": "TSL",
+      "rank": 380
+    },
+    {
+      "lemma": "confidential",
+      "display": "confidential",
+      "source": "TSL",
+      "rank": 381
+    },
+    {
+      "lemma": "ferry",
+      "display": "ferry",
+      "source": "TSL",
+      "rank": 389
+    },
+    {
+      "lemma": "instruct",
+      "display": "instruct",
+      "source": "TSL",
+      "rank": 392
+    },
+    {
+      "lemma": "vacuum",
+      "display": "vacuum",
+      "source": "TSL",
+      "rank": 409
+    },
+    {
+      "lemma": "seeker",
+      "display": "seeker",
+      "source": "TSL",
+      "rank": 428
+    },
+    {
+      "lemma": "afterward",
+      "display": "afterward",
+      "source": "TSL",
+      "rank": 433
+    },
+    {
+      "lemma": "caterer",
+      "display": "caterer",
+      "source": "TSL",
+      "rank": 439
+    },
+    {
+      "lemma": "anytime",
+      "display": "anytime",
+      "source": "TSL",
+      "rank": 456
+    },
+    {
+      "lemma": "badge",
+      "display": "badge",
+      "source": "TSL",
+      "rank": 457
+    },
+    {
+      "lemma": "meantime",
+      "display": "meantime",
+      "source": "TSL",
+      "rank": 468
+    },
+    {
+      "lemma": "merge",
+      "display": "merge",
+      "source": "TSL",
+      "rank": 469
+    },
+    {
+      "lemma": "pizza",
+      "display": "pizza",
+      "source": "TSL",
+      "rank": 472
+    },
+    {
+      "lemma": "rearrange",
+      "display": "rearrange",
+      "source": "TSL",
+      "rank": 488
+    },
+    {
+      "lemma": "portfolio",
+      "display": "portfolio",
+      "source": "TSL",
+      "rank": 507
+    },
+    {
+      "lemma": "deduct",
+      "display": "deduct",
+      "source": "TSL",
+      "rank": 518
+    },
+    {
+      "lemma": "motorcycle",
+      "display": "motorcycle",
+      "source": "TSL",
+      "rank": 528
+    },
+    {
+      "lemma": "certification",
+      "display": "certification",
+      "source": "TSL",
+      "rank": 542
+    },
+    {
+      "lemma": "visa",
+      "display": "visa",
+      "source": "TSL",
+      "rank": 559
+    },
+    {
+      "lemma": "absent",
+      "display": "absent",
+      "source": "TSL",
+      "rank": 562
+    },
+    {
+      "lemma": "layout",
+      "display": "layout",
+      "source": "TSL",
+      "rank": 579
+    },
+    {
+      "lemma": "pharmaceutical",
+      "display": "pharmaceutical",
+      "source": "TSL",
+      "rank": 582
+    },
+    {
+      "lemma": "unexpected",
+      "display": "unexpected",
+      "source": "TSL",
+      "rank": 589
+    },
+    {
+      "lemma": "eager",
+      "display": "eager",
+      "source": "TSL",
+      "rank": 598
+    },
+    {
+      "lemma": "institute",
+      "display": "institute",
+      "source": "TSL",
+      "rank": 604
+    },
+    {
+      "lemma": "recreational",
+      "display": "recreational",
+      "source": "TSL",
+      "rank": 614
+    },
+    {
+      "lemma": "separately",
+      "display": "separately",
+      "source": "TSL",
+      "rank": 619
+    },
+    {
+      "lemma": "referee",
+      "display": "referee",
+      "source": "TSL",
+      "rank": 646
+    },
+    {
+      "lemma": "detach",
+      "display": "detach",
+      "source": "TSL",
+      "rank": 674
+    },
+    {
+      "lemma": "familiarize",
+      "display": "familiarize",
+      "source": "TSL",
+      "rank": 678
+    },
+    {
+      "lemma": "intonation",
+      "display": "intonation",
+      "source": "TSL",
+      "rank": 680
+    },
+    {
+      "lemma": "freight",
+      "display": "freight",
+      "source": "TSL",
+      "rank": 716
+    },
+    {
+      "lemma": "introductory",
+      "display": "introductory",
+      "source": "TSL",
+      "rank": 723
+    },
+    {
+      "lemma": "portable",
+      "display": "portable",
+      "source": "TSL",
+      "rank": 733
+    },
+    {
+      "lemma": "reminder",
+      "display": "reminder",
+      "source": "TSL",
+      "rank": 737
+    },
+    {
+      "lemma": "spouse",
+      "display": "spouse",
+      "source": "TSL",
+      "rank": 744
+    },
+    {
+      "lemma": "ton",
+      "display": "ton",
+      "source": "TSL",
+      "rank": 747
+    },
+    {
+      "lemma": "enjoyable",
+      "display": "enjoyable",
+      "source": "TSL",
+      "rank": 766
+    },
+    {
+      "lemma": "administer",
+      "display": "administer",
+      "source": "TSL",
+      "rank": 802
+    },
+    {
+      "lemma": "browse",
+      "display": "browse",
+      "source": "TSL",
+      "rank": 806
+    },
+    {
+      "lemma": "collector",
+      "display": "collector",
+      "source": "TSL",
+      "rank": 809
+    },
+    {
+      "lemma": "individually",
+      "display": "individually",
+      "source": "TSL",
+      "rank": 827
+    },
+    {
+      "lemma": "rebate",
+      "display": "rebate",
+      "source": "TSL",
+      "rank": 871
+    },
+    {
+      "lemma": "recur",
+      "display": "recur",
+      "source": "TSL",
+      "rank": 872
+    },
+    {
+      "lemma": "strategic",
+      "display": "strategic",
+      "source": "TSL",
+      "rank": 876
+    },
+    {
+      "lemma": "unload",
+      "display": "unload",
+      "source": "TSL",
+      "rank": 881
+    },
+    {
+      "lemma": "flexibility",
+      "display": "flexibility",
+      "source": "TSL",
+      "rank": 910
+    },
+    {
+      "lemma": "oversee",
+      "display": "oversee",
+      "source": "TSL",
+      "rank": 929
+    },
+    {
+      "lemma": "redecorate",
+      "display": "redecorate",
+      "source": "TSL",
+      "rank": 937
+    },
+    {
+      "lemma": "refresh",
+      "display": "refresh",
+      "source": "TSL",
+      "rank": 939
+    },
+    {
+      "lemma": "desirable",
+      "display": "desirable",
+      "source": "TSL",
+      "rank": 969
+    },
+    {
+      "lemma": "excellence",
+      "display": "excellence",
+      "source": "TSL",
+      "rank": 976
+    },
+    {
+      "lemma": "farewell",
+      "display": "farewell",
+      "source": "TSL",
+      "rank": 978
+    },
+    {
+      "lemma": "misidentify",
+      "display": "misidentify",
+      "source": "TSL",
+      "rank": 996
+    },
+    {
+      "lemma": "purser",
+      "display": "purser",
+      "source": "TSL",
+      "rank": 1005
+    },
+    {
+      "lemma": "athletic",
+      "display": "athletic",
+      "source": "TSL",
+      "rank": 1028
+    },
+    {
+      "lemma": "familiarity",
+      "display": "familiarity",
+      "source": "TSL",
+      "rank": 1048
+    },
+    {
+      "lemma": "relocation",
+      "display": "relocation",
+      "source": "TSL",
+      "rank": 1074
+    },
+    {
+      "lemma": "residence",
+      "display": "residence",
+      "source": "TSL",
+      "rank": 1075
+    },
+    {
+      "lemma": "wheelchair",
+      "display": "wheelchair",
+      "source": "TSL",
+      "rank": 1094
+    },
+    {
+      "lemma": "appetizer",
+      "display": "appetizer",
+      "source": "TSL",
+      "rank": 1100
+    },
+    {
+      "lemma": "demolish",
+      "display": "demolish",
+      "source": "TSL",
+      "rank": 1117
+    },
+    {
+      "lemma": "foster",
+      "display": "foster",
+      "source": "TSL",
+      "rank": 1135
+    },
+    {
+      "lemma": "obligate",
+      "display": "obligate",
+      "source": "TSL",
+      "rank": 1152
+    },
+    {
+      "lemma": "railway",
+      "display": "railway",
+      "source": "TSL",
+      "rank": 1164
+    },
+    {
+      "lemma": "repetition",
+      "display": "repetition",
+      "source": "TSL",
+      "rank": 1170
+    },
+    {
+      "lemma": "sew",
+      "display": "sew",
+      "source": "TSL",
+      "rank": 1176
+    },
+    {
+      "lemma": "considerate",
+      "display": "considerate",
+      "source": "TSL",
+      "rank": 1206
+    },
+    {
+      "lemma": "hereby",
+      "display": "hereby",
+      "source": "TSL",
+      "rank": 1218
+    },
+    {
+      "lemma": "intently",
+      "display": "intently",
+      "source": "TSL",
+      "rank": 1225
+    },
+    {
+      "lemma": "bookcase",
+      "display": "bookcase",
+      "source": "TSL",
+      "rank": 1233
+    },
+    {
+      "lemma": "be",
+      "display": "be",
+      "source": "NGSL",
+      "rank": 2
+    },
+    {
+      "lemma": "that",
+      "display": "that",
+      "source": "NGSL",
+      "rank": 15
+    },
+    {
+      "lemma": "with",
+      "display": "with",
+      "source": "NGSL",
+      "rank": 18
+    },
+    {
+      "lemma": "but",
+      "display": "but",
+      "source": "NGSL",
+      "rank": 25
+    },
+    {
+      "lemma": "make",
+      "display": "make",
+      "source": "NGSL",
+      "rank": 48
+    },
+    {
+      "lemma": "other",
+      "display": "other",
+      "source": "NGSL",
+      "rank": 54
+    },
+    {
+      "lemma": "good",
+      "display": "good",
+      "source": "NGSL",
+      "rank": 56
+    },
+    {
+      "lemma": "take",
+      "display": "take",
+      "source": "NGSL",
+      "rank": 59
+    },
+    {
+      "lemma": "may",
+      "display": "may",
+      "source": "NGSL",
+      "rank": 97
+    },
+    {
+      "lemma": "tell",
+      "display": "tell",
+      "source": "NGSL",
+      "rank": 103
+    },
+    {
+      "lemma": "change",
+      "display": "change",
+      "source": "NGSL",
+      "rank": 113
+    },
+    {
+      "lemma": "write",
+      "display": "write",
+      "source": "NGSL",
+      "rank": 121
+    },
+    {
+      "lemma": "another",
+      "display": "another",
+      "source": "NGSL",
+      "rank": 140
+    },
+    {
+      "lemma": "off",
+      "display": "off",
+      "source": "NGSL",
+      "rank": 150
+    },
+    {
+      "lemma": "book",
+      "display": "book",
+      "source": "NGSL",
+      "rank": 171
+    },
+    {
+      "lemma": "let",
+      "display": "let",
+      "source": "NGSL",
+      "rank": 174
+    },
+    {
+      "lemma": "early",
+      "display": "early",
+      "source": "NGSL",
+      "rank": 197
+    },
+    {
+      "lemma": "information",
+      "display": "information",
+      "source": "NGSL",
+      "rank": 213
+    },
+    {
+      "lemma": "yes",
+      "display": "yes",
+      "source": "NGSL",
+      "rank": 228
+    },
+    {
+      "lemma": "increase",
+      "display": "increase",
+      "source": "NGSL",
+      "rank": 230
+    },
+    {
+      "lemma": "understand",
+      "display": "understand",
+      "source": "NGSL",
+      "rank": 243
+    },
+    {
+      "lemma": "car",
+      "display": "car",
+      "source": "NGSL",
+      "rank": 260
+    },
+    {
+      "lemma": "train",
+      "display": "train",
+      "source": "NGSL",
+      "rank": 289
+    },
+    {
+      "lemma": "local",
+      "display": "local",
+      "source": "NGSL",
+      "rank": 300
+    },
+    {
+      "lemma": "ever",
+      "display": "ever",
+      "source": "NGSL",
+      "rank": 317
+    },
+    {
+      "lemma": "send",
+      "display": "send",
+      "source": "NGSL",
+      "rank": 323
+    },
+    {
+      "lemma": "allow",
+      "display": "allow",
+      "source": "NGSL",
+      "rank": 324
+    },
+    {
+      "lemma": "bit",
+      "display": "bit",
+      "source": "NGSL",
+      "rank": 352
+    },
+    {
+      "lemma": "answer",
+      "display": "answer",
+      "source": "NGSL",
+      "rank": 355
+    },
+    {
+      "lemma": "subject",
+      "display": "subject",
+      "source": "NGSL",
+      "rank": 361
+    },
+    {
+      "lemma": "drive",
+      "display": "drive",
+      "source": "NGSL",
+      "rank": 387
+    },
+    {
+      "lemma": "political",
+      "display": "political",
+      "source": "NGSL",
+      "rank": 394
+    },
+    {
+      "lemma": "require",
+      "display": "require",
+      "source": "NGSL",
+      "rank": 402
+    },
+    {
+      "lemma": "someone",
+      "display": "someone",
+      "source": "NGSL",
+      "rank": 439
+    },
+    {
+      "lemma": "condition",
+      "display": "condition",
+      "source": "NGSL",
+      "rank": 445
+    },
+    {
+      "lemma": "role",
+      "display": "role",
+      "source": "NGSL",
+      "rank": 468
+    },
+    {
+      "lemma": "practice",
+      "display": "practice",
+      "source": "NGSL",
+      "rank": 484
+    },
+    {
+      "lemma": "travel",
+      "display": "travel",
+      "source": "NGSL",
+      "rank": 503
+    },
+    {
+      "lemma": "enjoy",
+      "display": "enjoy",
+      "source": "NGSL",
+      "rank": 504
+    },
+    {
+      "lemma": "boy",
+      "display": "boy",
+      "source": "NGSL",
+      "rank": 510
+    },
+    {
+      "lemma": "percent",
+      "display": "percent",
+      "source": "NGSL",
+      "rank": 549
+    },
+    {
+      "lemma": "focus",
+      "display": "focus",
+      "source": "NGSL",
+      "rank": 550
+    },
+    {
+      "lemma": "arrive",
+      "display": "arrive",
+      "source": "NGSL",
+      "rank": 588
+    },
+    {
+      "lemma": "former",
+      "display": "former",
+      "source": "NGSL",
+      "rank": 599
+    },
+    {
+      "lemma": "prepare",
+      "display": "prepare",
+      "source": "NGSL",
+      "rank": 604
+    },
+    {
+      "lemma": "piece",
+      "display": "piece",
+      "source": "NGSL",
+      "rank": 608
+    },
+    {
+      "lemma": "affect",
+      "display": "affect",
+      "source": "NGSL",
+      "rank": 639
+    },
+    {
+      "lemma": "region",
+      "display": "region",
+      "source": "NGSL",
+      "rank": 677
+    },
+    {
+      "lemma": "respect",
+      "display": "respect",
+      "source": "NGSL",
+      "rank": 681
+    },
+    {
+      "lemma": "simple",
+      "display": "simple",
+      "source": "NGSL",
+      "rank": 688
+    },
+    {
+      "lemma": "addition",
+      "display": "addition",
+      "source": "NGSL",
+      "rank": 707
+    },
+    {
+      "lemma": "station",
+      "display": "station",
+      "source": "NGSL",
+      "rank": 709
+    },
+    {
+      "lemma": "holiday",
+      "display": "holiday",
+      "source": "NGSL",
+      "rank": 742
+    },
+    {
+      "lemma": "method",
+      "display": "method",
+      "source": "NGSL",
+      "rank": 755
+    },
+    {
+      "lemma": "analysis",
+      "display": "analysis",
+      "source": "NGSL",
+      "rank": 756
+    },
+    {
+      "lemma": "hotel",
+      "display": "hotel",
+      "source": "NGSL",
+      "rank": 759
+    },
+    {
+      "lemma": "introduce",
+      "display": "introduce",
+      "source": "NGSL",
+      "rank": 772
+    },
+    {
+      "lemma": "bus",
+      "display": "bus",
+      "source": "NGSL",
+      "rank": 810
+    },
+    {
+      "lemma": "supply",
+      "display": "supply",
+      "source": "NGSL",
+      "rank": 814
+    },
+    {
+      "lemma": "indicate",
+      "display": "indicate",
+      "source": "NGSL",
+      "rank": 819
+    },
+    {
+      "lemma": "trip",
+      "display": "trip",
+      "source": "NGSL",
+      "rank": 825
+    },
+    {
+      "lemma": "except",
+      "display": "except",
+      "source": "NGSL",
+      "rank": 841
+    },
+    {
+      "lemma": "seat",
+      "display": "seat",
+      "source": "NGSL",
+      "rank": 852
+    },
+    {
+      "lemma": "push",
+      "display": "push",
+      "source": "NGSL",
+      "rank": 868
+    },
+    {
+      "lemma": "fly",
+      "display": "fly",
+      "source": "NGSL",
+      "rank": 881
+    },
+    {
+      "lemma": "obviously",
+      "display": "obviously",
+      "source": "NGSL",
+      "rank": 886
+    },
+    {
+      "lemma": "guess",
+      "display": "guess",
+      "source": "NGSL",
+      "rank": 901
+    },
+    {
+      "lemma": "everybody",
+      "display": "everybody",
+      "source": "NGSL",
+      "rank": 933
+    },
+    {
+      "lemma": "responsibility",
+      "display": "responsibility",
+      "source": "NGSL",
+      "rank": 962
+    },
+    {
+      "lemma": "shape",
+      "display": "shape",
+      "source": "NGSL",
+      "rank": 986
+    },
+    {
+      "lemma": "communication",
+      "display": "communication",
+      "source": "NGSL",
+      "rank": 991
+    },
+    {
+      "lemma": "unless",
+      "display": "unless",
+      "source": "NGSL",
+      "rank": 1005
+    },
+    {
+      "lemma": "independent",
+      "display": "independent",
+      "source": "NGSL",
+      "rank": 1006
+    },
+    {
+      "lemma": "majority",
+      "display": "majority",
+      "source": "NGSL",
+      "rank": 1009
+    },
+    {
+      "lemma": "count",
+      "display": "count",
+      "source": "NGSL",
+      "rank": 1022
+    },
+    {
+      "lemma": "straight",
+      "display": "straight",
+      "source": "NGSL",
+      "rank": 1072
+    },
+    {
+      "lemma": "flow",
+      "display": "flow",
+      "source": "NGSL",
+      "rank": 1079
+    },
+    {
+      "lemma": "tour",
+      "display": "tour",
+      "source": "NGSL",
+      "rank": 1089
+    },
+    {
+      "lemma": "ship",
+      "display": "ship",
+      "source": "NGSL",
+      "rank": 1093
+    },
+    {
+      "lemma": "perfect",
+      "display": "perfect",
+      "source": "NGSL",
+      "rank": 1111
+    },
+    {
+      "lemma": "launch",
+      "display": "launch",
+      "source": "NGSL",
+      "rank": 1131
+    },
+    {
+      "lemma": "taxi",
+      "display": "taxi",
+      "source": "NGSL",
+      "rank": 1148
+    },
+    {
+      "lemma": "ensure",
+      "display": "ensure",
+      "source": "NGSL",
+      "rank": 1153
+    },
+    {
+      "lemma": "contrast",
+      "display": "contrast",
+      "source": "NGSL",
+      "rank": 1179
+    },
+    {
+      "lemma": "gas",
+      "display": "gas",
+      "source": "NGSL",
+      "rank": 1189
+    },
+    {
+      "lemma": "quick",
+      "display": "quick",
+      "source": "NGSL",
+      "rank": 1195
+    },
+    {
+      "lemma": "driver",
+      "display": "driver",
+      "source": "NGSL",
+      "rank": 1200
+    },
+    {
+      "lemma": "map",
+      "display": "map",
+      "source": "NGSL",
+      "rank": 1212
+    },
+    {
+      "lemma": "flight",
+      "display": "flight",
+      "source": "NGSL",
+      "rank": 1219
+    },
+    {
+      "lemma": "solve",
+      "display": "solve",
+      "source": "NGSL",
+      "rank": 1221
+    },
+    {
+      "lemma": "traffic",
+      "display": "traffic",
+      "source": "NGSL",
+      "rank": 1225
+    },
+    {
+      "lemma": "failure",
+      "display": "failure",
+      "source": "NGSL",
+      "rank": 1239
+    },
+    {
+      "lemma": "ticket",
+      "display": "ticket",
+      "source": "NGSL",
+      "rank": 1249
+    },
+    {
+      "lemma": "repeat",
+      "display": "repeat",
+      "source": "NGSL",
+      "rank": 1253
+    },
+    {
+      "lemma": "plane",
+      "display": "plane",
+      "source": "NGSL",
+      "rank": 1259
+    },
+    {
+      "lemma": "chapter",
+      "display": "chapter",
+      "source": "NGSL",
+      "rank": 1275
+    },
+    {
+      "lemma": "suggestion",
+      "display": "suggestion",
+      "source": "NGSL",
+      "rank": 1284
+    },
+    {
+      "lemma": "fan",
+      "display": "fan",
+      "source": "NGSL",
+      "rank": 1306
+    },
+    {
+      "lemma": "delay",
+      "display": "delay",
+      "source": "NGSL",
+      "rank": 1310
+    },
+    {
+      "lemma": "engineer",
+      "display": "engineer",
+      "source": "NGSL",
+      "rank": 1312
+    },
+    {
+      "lemma": "tire",
+      "display": "tire",
+      "source": "NGSL",
+      "rank": 1331
+    },
+    {
+      "lemma": "active",
+      "display": "active",
+      "source": "NGSL",
+      "rank": 1354
+    },
+    {
+      "lemma": "tape",
+      "display": "tape",
+      "source": "NGSL",
+      "rank": 1371
+    },
+    {
+      "lemma": "usual",
+      "display": "usual",
+      "source": "NGSL",
+      "rank": 1385
+    },
+    {
+      "lemma": "vehicle",
+      "display": "vehicle",
+      "source": "NGSL",
+      "rank": 1408
+    },
+    {
+      "lemma": "route",
+      "display": "route",
+      "source": "NGSL",
+      "rank": 1410
+    },
+    {
+      "lemma": "bind",
+      "display": "bind",
+      "source": "NGSL",
+      "rank": 1411
+    },
+    {
+      "lemma": "domestic",
+      "display": "domestic",
+      "source": "NGSL",
+      "rank": 1454
+    },
+    {
+      "lemma": "belief",
+      "display": "belief",
+      "source": "NGSL",
+      "rank": 1456
+    },
+    {
+      "lemma": "ought",
+      "display": "ought",
+      "source": "NGSL",
+      "rank": 1477
+    },
+    {
+      "lemma": "hall",
+      "display": "hall",
+      "source": "NGSL",
+      "rank": 1480
+    },
+    {
+      "lemma": "tourist",
+      "display": "tourist",
+      "source": "NGSL",
+      "rank": 1486
+    },
+    {
+      "lemma": "industrial",
+      "display": "industrial",
+      "source": "NGSL",
+      "rank": 1494
+    },
+    {
+      "lemma": "factory",
+      "display": "factory",
+      "source": "NGSL",
+      "rank": 1530
+    },
+    {
+      "lemma": "typical",
+      "display": "typical",
+      "source": "NGSL",
+      "rank": 1536
+    },
+    {
+      "lemma": "definitely",
+      "display": "definitely",
+      "source": "NGSL",
+      "rank": 1557
+    },
+    {
+      "lemma": "appearance",
+      "display": "appearance",
+      "source": "NGSL",
+      "rank": 1568
+    },
+    {
+      "lemma": "fuel",
+      "display": "fuel",
+      "source": "NGSL",
+      "rank": 1605
+    },
+    {
+      "lemma": "expectation",
+      "display": "expectation",
+      "source": "NGSL",
+      "rank": 1606
+    },
+    {
+      "lemma": "ourselves",
+      "display": "ourselves",
+      "source": "NGSL",
+      "rank": 1615
+    },
+    {
+      "lemma": "engine",
+      "display": "engine",
+      "source": "NGSL",
+      "rank": 1617
+    },
+    {
+      "lemma": "tiny",
+      "display": "tiny",
+      "source": "NGSL",
+      "rank": 1636
+    },
+    {
+      "lemma": "intelligence",
+      "display": "intelligence",
+      "source": "NGSL",
+      "rank": 1673
+    },
+    {
+      "lemma": "folk",
+      "display": "folk",
+      "source": "NGSL",
+      "rank": 1675
+    },
+    {
+      "lemma": "reduction",
+      "display": "reduction",
+      "source": "NGSL",
+      "rank": 1687
+    },
+    {
+      "lemma": "reserve",
+      "display": "reserve",
+      "source": "NGSL",
+      "rank": 1688
+    },
+    {
+      "lemma": "impression",
+      "display": "impression",
+      "source": "NGSL",
+      "rank": 1717
+    },
+    {
+      "lemma": "joke",
+      "display": "joke",
+      "source": "NGSL",
+      "rank": 1719
+    },
+    {
+      "lemma": "impose",
+      "display": "impose",
+      "source": "NGSL",
+      "rank": 1723
+    },
+    {
+      "lemma": "dozen",
+      "display": "dozen",
+      "source": "NGSL",
+      "rank": 1765
+    },
+    {
+      "lemma": "urge",
+      "display": "urge",
+      "source": "NGSL",
+      "rank": 1786
+    },
+    {
+      "lemma": "pilot",
+      "display": "pilot",
+      "source": "NGSL",
+      "rank": 1796
+    },
+    {
+      "lemma": "communicate",
+      "display": "communicate",
+      "source": "NGSL",
+      "rank": 1800
+    },
+    {
+      "lemma": "immediate",
+      "display": "immediate",
+      "source": "NGSL",
+      "rank": 1806
+    },
+    {
+      "lemma": "self",
+      "display": "self",
+      "source": "NGSL",
+      "rank": 1833
+    },
+    {
+      "lemma": "gray",
+      "display": "gray",
+      "source": "NGSL",
+      "rank": 1849
+    },
+    {
+      "lemma": "freeze",
+      "display": "freeze",
+      "source": "NGSL",
+      "rank": 1856
+    },
+    {
+      "lemma": "nearby",
+      "display": "nearby",
+      "source": "NGSL",
+      "rank": 1895
+    },
+    {
+      "lemma": "tennis",
+      "display": "tennis",
+      "source": "NGSL",
+      "rank": 1917
+    },
+    {
+      "lemma": "aside",
+      "display": "aside",
+      "source": "NGSL",
+      "rank": 1944
+    },
+    {
+      "lemma": "severe",
+      "display": "severe",
+      "source": "NGSL",
+      "rank": 1947
+    },
+    {
+      "lemma": "integrate",
+      "display": "integrate",
+      "source": "NGSL",
+      "rank": 1955
+    },
+    {
+      "lemma": "bike",
+      "display": "bike",
+      "source": "NGSL",
+      "rank": 1979
+    },
+    {
+      "lemma": "wheel",
+      "display": "wheel",
+      "source": "NGSL",
+      "rank": 1985
+    },
+    {
+      "lemma": "interpretation",
+      "display": "interpretation",
+      "source": "NGSL",
+      "rank": 1989
+    },
+    {
+      "lemma": "supplier",
+      "display": "supplier",
+      "source": "NGSL",
+      "rank": 2004
+    },
+    {
+      "lemma": "respectively",
+      "display": "respectively",
+      "source": "NGSL",
+      "rank": 2018
+    },
+    {
+      "lemma": "enterprise",
+      "display": "enterprise",
+      "source": "NGSL",
+      "rank": 2051
+    },
+    {
+      "lemma": "port",
+      "display": "port",
+      "source": "NGSL",
+      "rank": 2056
+    },
+    {
+      "lemma": "arrival",
+      "display": "arrival",
+      "source": "NGSL",
+      "rank": 2058
+    },
+    {
+      "lemma": "gate",
+      "display": "gate",
+      "source": "NGSL",
+      "rank": 2060
+    },
+    {
+      "lemma": "ease",
+      "display": "ease",
+      "source": "NGSL",
+      "rank": 2061
+    },
+    {
+      "lemma": "virtually",
+      "display": "virtually",
+      "source": "NGSL",
+      "rank": 2072
+    },
+    {
+      "lemma": "coverage",
+      "display": "coverage",
+      "source": "NGSL",
+      "rank": 2074
+    },
+    {
+      "lemma": "isolate",
+      "display": "isolate",
+      "source": "NGSL",
+      "rank": 2080
+    },
+    {
+      "lemma": "truck",
+      "display": "truck",
+      "source": "NGSL",
+      "rank": 2113
+    },
+    {
+      "lemma": "spare",
+      "display": "spare",
+      "source": "NGSL",
+      "rank": 2126
+    },
+    {
+      "lemma": "constantly",
+      "display": "constantly",
+      "source": "NGSL",
+      "rank": 2154
+    },
+    {
+      "lemma": "strain",
+      "display": "strain",
+      "source": "NGSL",
+      "rank": 2179
+    },
+    {
+      "lemma": "remarkable",
+      "display": "remarkable",
+      "source": "NGSL",
+      "rank": 2191
+    },
+    {
+      "lemma": "adviser",
+      "display": "adviser",
+      "source": "NGSL",
+      "rank": 2201
+    },
+    {
+      "lemma": "van",
+      "display": "van",
+      "source": "NGSL",
+      "rank": 2217
+    },
+    {
+      "lemma": "planet",
+      "display": "planet",
+      "source": "NGSL",
+      "rank": 2219
+    },
+    {
+      "lemma": "depth",
+      "display": "depth",
+      "source": "NGSL",
+      "rank": 2224
+    },
+    {
+      "lemma": "entrance",
+      "display": "entrance",
+      "source": "NGSL",
+      "rank": 2225
+    },
+    {
+      "lemma": "portion",
+      "display": "portion",
+      "source": "NGSL",
+      "rank": 2229
+    },
+    {
+      "lemma": "independence",
+      "display": "independence",
+      "source": "NGSL",
+      "rank": 2233
+    },
+    {
+      "lemma": "jacket",
+      "display": "jacket",
+      "source": "NGSL",
+      "rank": 2253
+    },
+    {
+      "lemma": "resort",
+      "display": "resort",
+      "source": "NGSL",
+      "rank": 2258
+    },
+    {
+      "lemma": "frequency",
+      "display": "frequency",
+      "source": "NGSL",
+      "rank": 2295
+    },
+    {
+      "lemma": "grab",
+      "display": "grab",
+      "source": "NGSL",
+      "rank": 2303
+    },
+    {
+      "lemma": "entitle",
+      "display": "entitle",
+      "source": "NGSL",
+      "rank": 2304
+    },
+    {
+      "lemma": "pen",
+      "display": "pen",
+      "source": "NGSL",
+      "rank": 2320
+    },
+    {
+      "lemma": "detect",
+      "display": "detect",
+      "source": "NGSL",
+      "rank": 2345
+    },
+    {
+      "lemma": "universal",
+      "display": "universal",
+      "source": "NGSL",
+      "rank": 2355
+    },
+    {
+      "lemma": "keen",
+      "display": "keen",
+      "source": "NGSL",
+      "rank": 2364
+    },
+    {
+      "lemma": "cancel",
+      "display": "cancel",
+      "source": "NGSL",
+      "rank": 2390
+    },
+    {
+      "lemma": "bury",
+      "display": "bury",
+      "source": "NGSL",
+      "rank": 2406
+    },
+    {
+      "lemma": "possess",
+      "display": "possess",
+      "source": "NGSL",
+      "rank": 2413
+    },
+    {
+      "lemma": "violent",
+      "display": "violent",
+      "source": "NGSL",
+      "rank": 2424
+    },
+    {
+      "lemma": "successfully",
+      "display": "successfully",
+      "source": "NGSL",
+      "rank": 2433
+    },
+    {
+      "lemma": "rail",
+      "display": "rail",
+      "source": "NGSL",
+      "rank": 2440
+    },
+    {
+      "lemma": "evaluation",
+      "display": "evaluation",
+      "source": "NGSL",
+      "rank": 2454
+    },
+    {
+      "lemma": "flash",
+      "display": "flash",
+      "source": "NGSL",
+      "rank": 2485
+    },
+    {
+      "lemma": "personnel",
+      "display": "personnel",
+      "source": "NGSL",
+      "rank": 2501
+    },
+    {
+      "lemma": "fortune",
+      "display": "fortune",
+      "source": "NGSL",
+      "rank": 2516
+    },
+    {
+      "lemma": "pile",
+      "display": "pile",
+      "source": "NGSL",
+      "rank": 2518
+    },
+    {
+      "lemma": "inquiry",
+      "display": "inquiry",
+      "source": "NGSL",
+      "rank": 2565
+    },
+    {
+      "lemma": "shell",
+      "display": "shell",
+      "source": "NGSL",
+      "rank": 2570
+    },
+    {
+      "lemma": "distinct",
+      "display": "distinct",
+      "source": "NGSL",
+      "rank": 2572
+    },
+    {
+      "lemma": "compose",
+      "display": "compose",
+      "source": "NGSL",
+      "rank": 2579
+    },
+    {
+      "lemma": "airline",
+      "display": "airline",
+      "source": "NGSL",
+      "rank": 2602
+    },
+    {
+      "lemma": "tourism",
+      "display": "tourism",
+      "source": "NGSL",
+      "rank": 2628
+    },
+    {
+      "lemma": "shine",
+      "display": "shine",
+      "source": "NGSL",
+      "rank": 2632
+    },
+    {
+      "lemma": "complexity",
+      "display": "complexity",
+      "source": "NGSL",
+      "rank": 2644
+    },
+    {
+      "lemma": "weekly",
+      "display": "weekly",
+      "source": "NGSL",
+      "rank": 2661
+    },
+    {
+      "lemma": "bite",
+      "display": "bite",
+      "source": "NGSL",
+      "rank": 2663
+    },
+    {
+      "lemma": "controversial",
+      "display": "controversial",
+      "source": "NGSL",
+      "rank": 2685
+    },
+    {
+      "lemma": "harbor",
+      "display": "harbor",
+      "source": "NGSL",
+      "rank": 2704
+    },
+    {
+      "lemma": "rat",
+      "display": "rat",
+      "source": "NGSL",
+      "rank": 2712
+    },
+    {
+      "lemma": "portrait",
+      "display": "portrait",
+      "source": "NGSL",
+      "rank": 2713
+    },
+    {
+      "lemma": "uncertainty",
+      "display": "uncertainty",
+      "source": "NGSL",
+      "rank": 2734
+    },
+    {
+      "lemma": "comprise",
+      "display": "comprise",
+      "source": "NGSL",
+      "rank": 2739
+    },
+    {
+      "lemma": "fool",
+      "display": "fool",
+      "source": "NGSL",
+      "rank": 2765
+    },
+    {
+      "lemma": "hypothesis",
+      "display": "hypothesis",
+      "source": "NGSL",
+      "rank": 2775
+    },
+    {
+      "lemma": "tournament",
+      "display": "tournament",
+      "source": "NGSL",
+      "rank": 2782
+    },
+    {
+      "lemma": "fragment",
+      "display": "fragment",
+      "source": "NGSL",
+      "rank": 2784
+    },
+    {
+      "lemma": "hunger",
+      "display": "hunger",
+      "source": "NGSL",
+      "rank": 2804
+    },
+    {
+      "lemma": "ashamed",
+      "display": "ashamed",
+      "source": "NGSL",
+      "rank": 2806
+    }
+  ]
+}

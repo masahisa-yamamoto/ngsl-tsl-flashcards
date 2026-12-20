@@ -1,0 +1,2038 @@
+{
+  "chapter_id": "CH11",
+  "slug": "11_conflict_risk_and_turning_points",
+  "description": "危機・決断・ミステリー・逆転劇・人生の転機",
+  "total_words": 338,
+  "ngsl_count": 232,
+  "tsl_count": 106,
+  "words": [
+    {
+      "lemma": "clue",
+      "display": "clue",
+      "source": "TSL",
+      "rank": 56
+    },
+    {
+      "lemma": "banquet",
+      "display": "banquet",
+      "source": "TSL",
+      "rank": 117
+    },
+    {
+      "lemma": "distractor",
+      "display": "distractor",
+      "source": "TSL",
+      "rank": 120
+    },
+    {
+      "lemma": "calendar",
+      "display": "calendar",
+      "source": "TSL",
+      "rank": 126
+    },
+    {
+      "lemma": "provider",
+      "display": "provider",
+      "source": "TSL",
+      "rank": 133
+    },
+    {
+      "lemma": "recipient",
+      "display": "recipient",
+      "source": "TSL",
+      "rank": 137
+    },
+    {
+      "lemma": "mechanic",
+      "display": "mechanic",
+      "source": "TSL",
+      "rank": 140
+    },
+    {
+      "lemma": "briefcase",
+      "display": "briefcase",
+      "source": "TSL",
+      "rank": 169
+    },
+    {
+      "lemma": "dessert",
+      "display": "dessert",
+      "source": "TSL",
+      "rank": 170
+    },
+    {
+      "lemma": "overnight",
+      "display": "overnight",
+      "source": "TSL",
+      "rank": 174
+    },
+    {
+      "lemma": "venue",
+      "display": "venue",
+      "source": "TSL",
+      "rank": 175
+    },
+    {
+      "lemma": "advisor",
+      "display": "advisor",
+      "source": "TSL",
+      "rank": 179
+    },
+    {
+      "lemma": "stadium",
+      "display": "stadium",
+      "source": "TSL",
+      "rank": 192
+    },
+    {
+      "lemma": "alike",
+      "display": "alike",
+      "source": "TSL",
+      "rank": 207
+    },
+    {
+      "lemma": "refreshment",
+      "display": "refreshment",
+      "source": "TSL",
+      "rank": 211
+    },
+    {
+      "lemma": "quit",
+      "display": "quit",
+      "source": "TSL",
+      "rank": 223
+    },
+    {
+      "lemma": "captain",
+      "display": "captain",
+      "source": "TSL",
+      "rank": 226
+    },
+    {
+      "lemma": "complimentary",
+      "display": "complimentary",
+      "source": "TSL",
+      "rank": 231
+    },
+    {
+      "lemma": "hike",
+      "display": "hike",
+      "source": "TSL",
+      "rank": 232
+    },
+    {
+      "lemma": "relocate",
+      "display": "relocate",
+      "source": "TSL",
+      "rank": 236
+    },
+    {
+      "lemma": "baseball",
+      "display": "baseball",
+      "source": "TSL",
+      "rank": 245
+    },
+    {
+      "lemma": "seldom",
+      "display": "seldom",
+      "source": "TSL",
+      "rank": 251
+    },
+    {
+      "lemma": "signature",
+      "display": "signature",
+      "source": "TSL",
+      "rank": 252
+    },
+    {
+      "lemma": "carrier",
+      "display": "carrier",
+      "source": "TSL",
+      "rank": 254
+    },
+    {
+      "lemma": "thorough",
+      "display": "thorough",
+      "source": "TSL",
+      "rank": 262
+    },
+    {
+      "lemma": "cater",
+      "display": "cater",
+      "source": "TSL",
+      "rank": 264
+    },
+    {
+      "lemma": "stack",
+      "display": "stack",
+      "source": "TSL",
+      "rank": 273
+    },
+    {
+      "lemma": "delete",
+      "display": "delete",
+      "source": "TSL",
+      "rank": 299
+    },
+    {
+      "lemma": "illogical",
+      "display": "illogical",
+      "source": "TSL",
+      "rank": 300
+    },
+    {
+      "lemma": "expertise",
+      "display": "expertise",
+      "source": "TSL",
+      "rank": 311
+    },
+    {
+      "lemma": "taker",
+      "display": "taker",
+      "source": "TSL",
+      "rank": 313
+    },
+    {
+      "lemma": "transit",
+      "display": "transit",
+      "source": "TSL",
+      "rank": 327
+    },
+    {
+      "lemma": "overdue",
+      "display": "overdue",
+      "source": "TSL",
+      "rank": 348
+    },
+    {
+      "lemma": "conditioner",
+      "display": "conditioner",
+      "source": "TSL",
+      "rank": 352
+    },
+    {
+      "lemma": "enroll",
+      "display": "enroll",
+      "source": "TSL",
+      "rank": 353
+    },
+    {
+      "lemma": "packet",
+      "display": "packet",
+      "source": "TSL",
+      "rank": 358
+    },
+    {
+      "lemma": "auto",
+      "display": "auto",
+      "source": "TSL",
+      "rank": 361
+    },
+    {
+      "lemma": "franchise",
+      "display": "franchise",
+      "source": "TSL",
+      "rank": 368
+    },
+    {
+      "lemma": "jet",
+      "display": "jet",
+      "source": "TSL",
+      "rank": 382
+    },
+    {
+      "lemma": "overview",
+      "display": "overview",
+      "source": "TSL",
+      "rank": 396
+    },
+    {
+      "lemma": "spacious",
+      "display": "spacious",
+      "source": "TSL",
+      "rank": 399
+    },
+    {
+      "lemma": "accomplishment",
+      "display": "accomplishment",
+      "source": "TSL",
+      "rank": 400
+    },
+    {
+      "lemma": "reinforce",
+      "display": "reinforce",
+      "source": "TSL",
+      "rank": 407
+    },
+    {
+      "lemma": "cooperate",
+      "display": "cooperate",
+      "source": "TSL",
+      "rank": 414
+    },
+    {
+      "lemma": "durable",
+      "display": "durable",
+      "source": "TSL",
+      "rank": 442
+    },
+    {
+      "lemma": "malfunction",
+      "display": "malfunction",
+      "source": "TSL",
+      "rank": 445
+    },
+    {
+      "lemma": "lengthy",
+      "display": "lengthy",
+      "source": "TSL",
+      "rank": 466
+    },
+    {
+      "lemma": "escort",
+      "display": "escort",
+      "source": "TSL",
+      "rank": 482
+    },
+    {
+      "lemma": "realtor",
+      "display": "realtor",
+      "source": "TSL",
+      "rank": 487
+    },
+    {
+      "lemma": "businessperson",
+      "display": "businessperson",
+      "source": "TSL",
+      "rank": 495
+    },
+    {
+      "lemma": "mislead",
+      "display": "mislead",
+      "source": "TSL",
+      "rank": 503
+    },
+    {
+      "lemma": "necessity",
+      "display": "necessity",
+      "source": "TSL",
+      "rank": 529
+    },
+    {
+      "lemma": "proofread",
+      "display": "proofread",
+      "source": "TSL",
+      "rank": 532
+    },
+    {
+      "lemma": "closure",
+      "display": "closure",
+      "source": "TSL",
+      "rank": 543
+    },
+    {
+      "lemma": "expiration",
+      "display": "expiration",
+      "source": "TSL",
+      "rank": 546
+    },
+    {
+      "lemma": "simplify",
+      "display": "simplify",
+      "source": "TSL",
+      "rank": 586
+    },
+    {
+      "lemma": "comply",
+      "display": "comply",
+      "source": "TSL",
+      "rank": 595
+    },
+    {
+      "lemma": "embassy",
+      "display": "embassy",
+      "source": "TSL",
+      "rank": 600
+    },
+    {
+      "lemma": "parade",
+      "display": "parade",
+      "source": "TSL",
+      "rank": 610
+    },
+    {
+      "lemma": "turnover",
+      "display": "turnover",
+      "source": "TSL",
+      "rank": 620
+    },
+    {
+      "lemma": "balcony",
+      "display": "balcony",
+      "source": "TSL",
+      "rank": 626
+    },
+    {
+      "lemma": "referral",
+      "display": "referral",
+      "source": "TSL",
+      "rank": 647
+    },
+    {
+      "lemma": "runner",
+      "display": "runner",
+      "source": "TSL",
+      "rank": 649
+    },
+    {
+      "lemma": "aboard",
+      "display": "aboard",
+      "source": "TSL",
+      "rank": 655
+    },
+    {
+      "lemma": "certify",
+      "display": "certify",
+      "source": "TSL",
+      "rank": 664
+    },
+    {
+      "lemma": "consistently",
+      "display": "consistently",
+      "source": "TSL",
+      "rank": 670
+    },
+    {
+      "lemma": "deck",
+      "display": "deck",
+      "source": "TSL",
+      "rank": 672
+    },
+    {
+      "lemma": "hotline",
+      "display": "hotline",
+      "source": "TSL",
+      "rank": 679
+    },
+    {
+      "lemma": "punctual",
+      "display": "punctual",
+      "source": "TSL",
+      "rank": 734
+    },
+    {
+      "lemma": "vend",
+      "display": "vend",
+      "source": "TSL",
+      "rank": 748
+    },
+    {
+      "lemma": "asleep",
+      "display": "asleep",
+      "source": "TSL",
+      "rank": 752
+    },
+    {
+      "lemma": "hazardous",
+      "display": "hazardous",
+      "source": "TSL",
+      "rank": 775
+    },
+    {
+      "lemma": "repairperson",
+      "display": "repairperson",
+      "source": "TSL",
+      "rank": 786
+    },
+    {
+      "lemma": "escalator",
+      "display": "escalator",
+      "source": "TSL",
+      "rank": 819
+    },
+    {
+      "lemma": "exotic",
+      "display": "exotic",
+      "source": "TSL",
+      "rank": 820
+    },
+    {
+      "lemma": "reflexive",
+      "display": "reflexive",
+      "source": "TSL",
+      "rank": 838
+    },
+    {
+      "lemma": "beginner",
+      "display": "beginner",
+      "source": "TSL",
+      "rank": 849
+    },
+    {
+      "lemma": "charitable",
+      "display": "charitable",
+      "source": "TSL",
+      "rank": 853
+    },
+    {
+      "lemma": "disrupt",
+      "display": "disrupt",
+      "source": "TSL",
+      "rank": 861
+    },
+    {
+      "lemma": "staple",
+      "display": "staple",
+      "source": "TSL",
+      "rank": 875
+    },
+    {
+      "lemma": "ambassador",
+      "display": "ambassador",
+      "source": "TSL",
+      "rank": 887
+    },
+    {
+      "lemma": "delicate",
+      "display": "delicate",
+      "source": "TSL",
+      "rank": 902
+    },
+    {
+      "lemma": "hazard",
+      "display": "hazard",
+      "source": "TSL",
+      "rank": 917
+    },
+    {
+      "lemma": "popcorn",
+      "display": "popcorn",
+      "source": "TSL",
+      "rank": 932
+    },
+    {
+      "lemma": "ray",
+      "display": "ray",
+      "source": "TSL",
+      "rank": 936
+    },
+    {
+      "lemma": "skateboard",
+      "display": "skateboard",
+      "source": "TSL",
+      "rank": 946
+    },
+    {
+      "lemma": "theft",
+      "display": "theft",
+      "source": "TSL",
+      "rank": 950
+    },
+    {
+      "lemma": "yen",
+      "display": "yen",
+      "source": "TSL",
+      "rank": 956
+    },
+    {
+      "lemma": "affirmative",
+      "display": "affirmative",
+      "source": "TSL",
+      "rank": 959
+    },
+    {
+      "lemma": "fleet",
+      "display": "fleet",
+      "source": "TSL",
+      "rank": 981
+    },
+    {
+      "lemma": "reassure",
+      "display": "reassure",
+      "source": "TSL",
+      "rank": 1006
+    },
+    {
+      "lemma": "comb",
+      "display": "comb",
+      "source": "TSL",
+      "rank": 1036
+    },
+    {
+      "lemma": "compliance",
+      "display": "compliance",
+      "source": "TSL",
+      "rank": 1038
+    },
+    {
+      "lemma": "expedite",
+      "display": "expedite",
+      "source": "TSL",
+      "rank": 1046
+    },
+    {
+      "lemma": "needy",
+      "display": "needy",
+      "source": "TSL",
+      "rank": 1064
+    },
+    {
+      "lemma": "stereo",
+      "display": "stereo",
+      "source": "TSL",
+      "rank": 1085
+    },
+    {
+      "lemma": "wrinkle",
+      "display": "wrinkle",
+      "source": "TSL",
+      "rank": 1097
+    },
+    {
+      "lemma": "bound",
+      "display": "bound",
+      "source": "TSL",
+      "rank": 1107
+    },
+    {
+      "lemma": "devastate",
+      "display": "devastate",
+      "source": "TSL",
+      "rank": 1120
+    },
+    {
+      "lemma": "outage",
+      "display": "outage",
+      "source": "TSL",
+      "rank": 1156
+    },
+    {
+      "lemma": "paralegal",
+      "display": "paralegal",
+      "source": "TSL",
+      "rank": 1158
+    },
+    {
+      "lemma": "rehearsal",
+      "display": "rehearsal",
+      "source": "TSL",
+      "rank": 1168
+    },
+    {
+      "lemma": "vanilla",
+      "display": "vanilla",
+      "source": "TSL",
+      "rank": 1192
+    },
+    {
+      "lemma": "wristwatch",
+      "display": "wristwatch",
+      "source": "TSL",
+      "rank": 1194
+    },
+    {
+      "lemma": "bulb",
+      "display": "bulb",
+      "source": "TSL",
+      "rank": 1202
+    },
+    {
+      "lemma": "factual",
+      "display": "factual",
+      "source": "TSL",
+      "rank": 1213
+    },
+    {
+      "lemma": "to",
+      "display": "to",
+      "source": "NGSL",
+      "rank": 5
+    },
+    {
+      "lemma": "not",
+      "display": "not",
+      "source": "NGSL",
+      "rank": 14
+    },
+    {
+      "lemma": "on",
+      "display": "on",
+      "source": "NGSL",
+      "rank": 17
+    },
+    {
+      "lemma": "she",
+      "display": "she",
+      "source": "NGSL",
+      "rank": 24
+    },
+    {
+      "lemma": "about",
+      "display": "about",
+      "source": "NGSL",
+      "rank": 37
+    },
+    {
+      "lemma": "which",
+      "display": "which",
+      "source": "NGSL",
+      "rank": 39
+    },
+    {
+      "lemma": "get",
+      "display": "get",
+      "source": "NGSL",
+      "rank": 43
+    },
+    {
+      "lemma": "into",
+      "display": "into",
+      "source": "NGSL",
+      "rank": 73
+    },
+    {
+      "lemma": "how",
+      "display": "how",
+      "source": "NGSL",
+      "rank": 93
+    },
+    {
+      "lemma": "call",
+      "display": "call",
+      "source": "NGSL",
+      "rank": 105
+    },
+    {
+      "lemma": "long",
+      "display": "long",
+      "source": "NGSL",
+      "rank": 115
+    },
+    {
+      "lemma": "part",
+      "display": "part",
+      "source": "NGSL",
+      "rank": 130
+    },
+    {
+      "lemma": "interest",
+      "display": "interest",
+      "source": "NGSL",
+      "rank": 142
+    },
+    {
+      "lemma": "high",
+      "display": "high",
+      "source": "NGSL",
+      "rank": 148
+    },
+    {
+      "lemma": "different",
+      "display": "different",
+      "source": "NGSL",
+      "rank": 149
+    },
+    {
+      "lemma": "under",
+      "display": "under",
+      "source": "NGSL",
+      "rank": 193
+    },
+    {
+      "lemma": "turn",
+      "display": "turn",
+      "source": "NGSL",
+      "rank": 194
+    },
+    {
+      "lemma": "order",
+      "display": "order",
+      "source": "NGSL",
+      "rank": 215
+    },
+    {
+      "lemma": "issue",
+      "display": "issue",
+      "source": "NGSL",
+      "rank": 218
+    },
+    {
+      "lemma": "today",
+      "display": "today",
+      "source": "NGSL",
+      "rank": 246
+    },
+    {
+      "lemma": "hour",
+      "display": "hour",
+      "source": "NGSL",
+      "rank": 247
+    },
+    {
+      "lemma": "line",
+      "display": "line",
+      "source": "NGSL",
+      "rank": 274
+    },
+    {
+      "lemma": "view",
+      "display": "view",
+      "source": "NGSL",
+      "rank": 293
+    },
+    {
+      "lemma": "control",
+      "display": "control",
+      "source": "NGSL",
+      "rank": 301
+    },
+    {
+      "lemma": "effect",
+      "display": "effect",
+      "source": "NGSL",
+      "rank": 315
+    },
+    {
+      "lemma": "power",
+      "display": "power",
+      "source": "NGSL",
+      "rank": 331
+    },
+    {
+      "lemma": "nothing",
+      "display": "nothing",
+      "source": "NGSL",
+      "rank": 336
+    },
+    {
+      "lemma": "force",
+      "display": "force",
+      "source": "NGSL",
+      "rank": 346
+    },
+    {
+      "lemma": "letter",
+      "display": "letter",
+      "source": "NGSL",
+      "rank": 358
+    },
+    {
+      "lemma": "involve",
+      "display": "involve",
+      "source": "NGSL",
+      "rank": 379
+    },
+    {
+      "lemma": "reach",
+      "display": "reach",
+      "source": "NGSL",
+      "rank": 380
+    },
+    {
+      "lemma": "short",
+      "display": "short",
+      "source": "NGSL",
+      "rank": 419
+    },
+    {
+      "lemma": "cover",
+      "display": "cover",
+      "source": "NGSL",
+      "rank": 424
+    },
+    {
+      "lemma": "morning",
+      "display": "morning",
+      "source": "NGSL",
+      "rank": 434
+    },
+    {
+      "lemma": "war",
+      "display": "war",
+      "source": "NGSL",
+      "rank": 435
+    },
+    {
+      "lemma": "above",
+      "display": "above",
+      "source": "NGSL",
+      "rank": 440
+    },
+    {
+      "lemma": "die",
+      "display": "die",
+      "source": "NGSL",
+      "rank": 454
+    },
+    {
+      "lemma": "model",
+      "display": "model",
+      "source": "NGSL",
+      "rank": 485
+    },
+    {
+      "lemma": "front",
+      "display": "front",
+      "source": "NGSL",
+      "rank": 488
+    },
+    {
+      "lemma": "death",
+      "display": "death",
+      "source": "NGSL",
+      "rank": 505
+    },
+    {
+      "lemma": "organization",
+      "display": "organization",
+      "source": "NGSL",
+      "rank": 512
+    },
+    {
+      "lemma": "round",
+      "display": "round",
+      "source": "NGSL",
+      "rank": 519
+    },
+    {
+      "lemma": "kill",
+      "display": "kill",
+      "source": "NGSL",
+      "rank": 533
+    },
+    {
+      "lemma": "air",
+      "display": "air",
+      "source": "NGSL",
+      "rank": 542
+    },
+    {
+      "lemma": "risk",
+      "display": "risk",
+      "source": "NGSL",
+      "rank": 545
+    },
+    {
+      "lemma": "address",
+      "display": "address",
+      "source": "NGSL",
+      "rank": 558
+    },
+    {
+      "lemma": "chance",
+      "display": "chance",
+      "source": "NGSL",
+      "rank": 560
+    },
+    {
+      "lemma": "save",
+      "display": "save",
+      "source": "NGSL",
+      "rank": 566
+    },
+    {
+      "lemma": "demand",
+      "display": "demand",
+      "source": "NGSL",
+      "rank": 570
+    },
+    {
+      "lemma": "check",
+      "display": "check",
+      "source": "NGSL",
+      "rank": 580
+    },
+    {
+      "lemma": "fight",
+      "display": "fight",
+      "source": "NGSL",
+      "rank": 595
+    },
+    {
+      "lemma": "cell",
+      "display": "cell",
+      "source": "NGSL",
+      "rank": 629
+    },
+    {
+      "lemma": "attack",
+      "display": "attack",
+      "source": "NGSL",
+      "rank": 632
+    },
+    {
+      "lemma": "relate",
+      "display": "relate",
+      "source": "NGSL",
+      "rank": 642
+    },
+    {
+      "lemma": "drink",
+      "display": "drink",
+      "source": "NGSL",
+      "rank": 655
+    },
+    {
+      "lemma": "various",
+      "display": "various",
+      "source": "NGSL",
+      "rank": 682
+    },
+    {
+      "lemma": "guy",
+      "display": "guy",
+      "source": "NGSL",
+      "rank": 701
+    },
+    {
+      "lemma": "function",
+      "display": "function",
+      "source": "NGSL",
+      "rank": 702
+    },
+    {
+      "lemma": "significant",
+      "display": "significant",
+      "source": "NGSL",
+      "rank": 720
+    },
+    {
+      "lemma": "discussion",
+      "display": "discussion",
+      "source": "NGSL",
+      "rank": 764
+    },
+    {
+      "lemma": "challenge",
+      "display": "challenge",
+      "source": "NGSL",
+      "rank": 766
+    },
+    {
+      "lemma": "nearly",
+      "display": "nearly",
+      "source": "NGSL",
+      "rank": 768
+    },
+    {
+      "lemma": "pull",
+      "display": "pull",
+      "source": "NGSL",
+      "rank": 799
+    },
+    {
+      "lemma": "deep",
+      "display": "deep",
+      "source": "NGSL",
+      "rank": 840
+    },
+    {
+      "lemma": "advance",
+      "display": "advance",
+      "source": "NGSL",
+      "rank": 844
+    },
+    {
+      "lemma": "goal",
+      "display": "goal",
+      "source": "NGSL",
+      "rank": 856
+    },
+    {
+      "lemma": "quarter",
+      "display": "quarter",
+      "source": "NGSL",
+      "rank": 869
+    },
+    {
+      "lemma": "successful",
+      "display": "successful",
+      "source": "NGSL",
+      "rank": 872
+    },
+    {
+      "lemma": "male",
+      "display": "male",
+      "source": "NGSL",
+      "rank": 914
+    },
+    {
+      "lemma": "dark",
+      "display": "dark",
+      "source": "NGSL",
+      "rank": 923
+    },
+    {
+      "lemma": "dead",
+      "display": "dead",
+      "source": "NGSL",
+      "rank": 947
+    },
+    {
+      "lemma": "afternoon",
+      "display": "afternoon",
+      "source": "NGSL",
+      "rank": 948
+    },
+    {
+      "lemma": "prefer",
+      "display": "prefer",
+      "source": "NGSL",
+      "rank": 949
+    },
+    {
+      "lemma": "somebody",
+      "display": "somebody",
+      "source": "NGSL",
+      "rank": 983
+    },
+    {
+      "lemma": "immediately",
+      "display": "immediately",
+      "source": "NGSL",
+      "rank": 988
+    },
+    {
+      "lemma": "survey",
+      "display": "survey",
+      "source": "NGSL",
+      "rank": 1008
+    },
+    {
+      "lemma": "conduct",
+      "display": "conduct",
+      "source": "NGSL",
+      "rank": 1054
+    },
+    {
+      "lemma": "extra",
+      "display": "extra",
+      "source": "NGSL",
+      "rank": 1058
+    },
+    {
+      "lemma": "primary",
+      "display": "primary",
+      "source": "NGSL",
+      "rank": 1067
+    },
+    {
+      "lemma": "progress",
+      "display": "progress",
+      "source": "NGSL",
+      "rank": 1101
+    },
+    {
+      "lemma": "user",
+      "display": "user",
+      "source": "NGSL",
+      "rank": 1115
+    },
+    {
+      "lemma": "percentage",
+      "display": "percentage",
+      "source": "NGSL",
+      "rank": 1125
+    },
+    {
+      "lemma": "peace",
+      "display": "peace",
+      "source": "NGSL",
+      "rank": 1126
+    },
+    {
+      "lemma": "institution",
+      "display": "institution",
+      "source": "NGSL",
+      "rank": 1137
+    },
+    {
+      "lemma": "struggle",
+      "display": "struggle",
+      "source": "NGSL",
+      "rank": 1171
+    },
+    {
+      "lemma": "select",
+      "display": "select",
+      "source": "NGSL",
+      "rank": 1173
+    },
+    {
+      "lemma": "fully",
+      "display": "fully",
+      "source": "NGSL",
+      "rank": 1178
+    },
+    {
+      "lemma": "conflict",
+      "display": "conflict",
+      "source": "NGSL",
+      "rank": 1184
+    },
+    {
+      "lemma": "presence",
+      "display": "presence",
+      "source": "NGSL",
+      "rank": 1186
+    },
+    {
+      "lemma": "scale",
+      "display": "scale",
+      "source": "NGSL",
+      "rank": 1199
+    },
+    {
+      "lemma": "survive",
+      "display": "survive",
+      "source": "NGSL",
+      "rank": 1218
+    },
+    {
+      "lemma": "hide",
+      "display": "hide",
+      "source": "NGSL",
+      "rank": 1247
+    },
+    {
+      "lemma": "owner",
+      "display": "owner",
+      "source": "NGSL",
+      "rank": 1258
+    },
+    {
+      "lemma": "commercial",
+      "display": "commercial",
+      "source": "NGSL",
+      "rank": 1260
+    },
+    {
+      "lemma": "burn",
+      "display": "burn",
+      "source": "NGSL",
+      "rank": 1280
+    },
+    {
+      "lemma": "currently",
+      "display": "currently",
+      "source": "NGSL",
+      "rank": 1293
+    },
+    {
+      "lemma": "engage",
+      "display": "engage",
+      "source": "NGSL",
+      "rank": 1299
+    },
+    {
+      "lemma": "powerful",
+      "display": "powerful",
+      "source": "NGSL",
+      "rank": 1300
+    },
+    {
+      "lemma": "crisis",
+      "display": "crisis",
+      "source": "NGSL",
+      "rank": 1302
+    },
+    {
+      "lemma": "weapon",
+      "display": "weapon",
+      "source": "NGSL",
+      "rank": 1325
+    },
+    {
+      "lemma": "broad",
+      "display": "broad",
+      "source": "NGSL",
+      "rank": 1330
+    },
+    {
+      "lemma": "actual",
+      "display": "actual",
+      "source": "NGSL",
+      "rank": 1335
+    },
+    {
+      "lemma": "battle",
+      "display": "battle",
+      "source": "NGSL",
+      "rank": 1337
+    },
+    {
+      "lemma": "threat",
+      "display": "threat",
+      "source": "NGSL",
+      "rank": 1348
+    },
+    {
+      "lemma": "accident",
+      "display": "accident",
+      "source": "NGSL",
+      "rank": 1349
+    },
+    {
+      "lemma": "cancer",
+      "display": "cancer",
+      "source": "NGSL",
+      "rank": 1357
+    },
+    {
+      "lemma": "murder",
+      "display": "murder",
+      "source": "NGSL",
+      "rank": 1376
+    },
+    {
+      "lemma": "soldier",
+      "display": "soldier",
+      "source": "NGSL",
+      "rank": 1378
+    },
+    {
+      "lemma": "shock",
+      "display": "shock",
+      "source": "NGSL",
+      "rank": 1383
+    },
+    {
+      "lemma": "danger",
+      "display": "danger",
+      "source": "NGSL",
+      "rank": 1416
+    },
+    {
+      "lemma": "bomb",
+      "display": "bomb",
+      "source": "NGSL",
+      "rank": 1417
+    },
+    {
+      "lemma": "army",
+      "display": "army",
+      "source": "NGSL",
+      "rank": 1418
+    },
+    {
+      "lemma": "dangerous",
+      "display": "dangerous",
+      "source": "NGSL",
+      "rank": 1419
+    },
+    {
+      "lemma": "violence",
+      "display": "violence",
+      "source": "NGSL",
+      "rank": 1436
+    },
+    {
+      "lemma": "manner",
+      "display": "manner",
+      "source": "NGSL",
+      "rank": 1441
+    },
+    {
+      "lemma": "gun",
+      "display": "gun",
+      "source": "NGSL",
+      "rank": 1442
+    },
+    {
+      "lemma": "civil",
+      "display": "civil",
+      "source": "NGSL",
+      "rank": 1449
+    },
+    {
+      "lemma": "temperature",
+      "display": "temperature",
+      "source": "NGSL",
+      "rank": 1452
+    },
+    {
+      "lemma": "troop",
+      "display": "troop",
+      "source": "NGSL",
+      "rank": 1457
+    },
+    {
+      "lemma": "acquire",
+      "display": "acquire",
+      "source": "NGSL",
+      "rank": 1464
+    },
+    {
+      "lemma": "escape",
+      "display": "escape",
+      "source": "NGSL",
+      "rank": 1482
+    },
+    {
+      "lemma": "suspect",
+      "display": "suspect",
+      "source": "NGSL",
+      "rank": 1490
+    },
+    {
+      "lemma": "register",
+      "display": "register",
+      "source": "NGSL",
+      "rank": 1500
+    },
+    {
+      "lemma": "slowly",
+      "display": "slowly",
+      "source": "NGSL",
+      "rank": 1512
+    },
+    {
+      "lemma": "threaten",
+      "display": "threaten",
+      "source": "NGSL",
+      "rank": 1521
+    },
+    {
+      "lemma": "resident",
+      "display": "resident",
+      "source": "NGSL",
+      "rank": 1539
+    },
+    {
+      "lemma": "principal",
+      "display": "principal",
+      "source": "NGSL",
+      "rank": 1555
+    },
+    {
+      "lemma": "instrument",
+      "display": "instrument",
+      "source": "NGSL",
+      "rank": 1596
+    },
+    {
+      "lemma": "practical",
+      "display": "practical",
+      "source": "NGSL",
+      "rank": 1598
+    },
+    {
+      "lemma": "sexual",
+      "display": "sexual",
+      "source": "NGSL",
+      "rank": 1609
+    },
+    {
+      "lemma": "conservative",
+      "display": "conservative",
+      "source": "NGSL",
+      "rank": 1620
+    },
+    {
+      "lemma": "personality",
+      "display": "personality",
+      "source": "NGSL",
+      "rank": 1652
+    },
+    {
+      "lemma": "capture",
+      "display": "capture",
+      "source": "NGSL",
+      "rank": 1658
+    },
+    {
+      "lemma": "shout",
+      "display": "shout",
+      "source": "NGSL",
+      "rank": 1666
+    },
+    {
+      "lemma": "weak",
+      "display": "weak",
+      "source": "NGSL",
+      "rank": 1685
+    },
+    {
+      "lemma": "tone",
+      "display": "tone",
+      "source": "NGSL",
+      "rank": 1693
+    },
+    {
+      "lemma": "steal",
+      "display": "steal",
+      "source": "NGSL",
+      "rank": 1707
+    },
+    {
+      "lemma": "command",
+      "display": "command",
+      "source": "NGSL",
+      "rank": 1714
+    },
+    {
+      "lemma": "kick",
+      "display": "kick",
+      "source": "NGSL",
+      "rank": 1730
+    },
+    {
+      "lemma": "accuse",
+      "display": "accuse",
+      "source": "NGSL",
+      "rank": 1755
+    },
+    {
+      "lemma": "remark",
+      "display": "remark",
+      "source": "NGSL",
+      "rank": 1760
+    },
+    {
+      "lemma": "victory",
+      "display": "victory",
+      "source": "NGSL",
+      "rank": 1776
+    },
+    {
+      "lemma": "resolve",
+      "display": "resolve",
+      "source": "NGSL",
+      "rank": 1777
+    },
+    {
+      "lemma": "enemy",
+      "display": "enemy",
+      "source": "NGSL",
+      "rank": 1787
+    },
+    {
+      "lemma": "smell",
+      "display": "smell",
+      "source": "NGSL",
+      "rank": 1791
+    },
+    {
+      "lemma": "hi",
+      "display": "hi",
+      "source": "NGSL",
+      "rank": 1826
+    },
+    {
+      "lemma": "panel",
+      "display": "panel",
+      "source": "NGSL",
+      "rank": 1837
+    },
+    {
+      "lemma": "maximum",
+      "display": "maximum",
+      "source": "NGSL",
+      "rank": 1841
+    },
+    {
+      "lemma": "reputation",
+      "display": "reputation",
+      "source": "NGSL",
+      "rank": 1859
+    },
+    {
+      "lemma": "lucky",
+      "display": "lucky",
+      "source": "NGSL",
+      "rank": 1866
+    },
+    {
+      "lemma": "crash",
+      "display": "crash",
+      "source": "NGSL",
+      "rank": 1867
+    },
+    {
+      "lemma": "deserve",
+      "display": "deserve",
+      "source": "NGSL",
+      "rank": 1872
+    },
+    {
+      "lemma": "defend",
+      "display": "defend",
+      "source": "NGSL",
+      "rank": 1874
+    },
+    {
+      "lemma": "collapse",
+      "display": "collapse",
+      "source": "NGSL",
+      "rank": 1879
+    },
+    {
+      "lemma": "defeat",
+      "display": "defeat",
+      "source": "NGSL",
+      "rank": 1886
+    },
+    {
+      "lemma": "emergency",
+      "display": "emergency",
+      "source": "NGSL",
+      "rank": 1891
+    },
+    {
+      "lemma": "breast",
+      "display": "breast",
+      "source": "NGSL",
+      "rank": 1900
+    },
+    {
+      "lemma": "excuse",
+      "display": "excuse",
+      "source": "NGSL",
+      "rank": 1915
+    },
+    {
+      "lemma": "luck",
+      "display": "luck",
+      "source": "NGSL",
+      "rank": 1934
+    },
+    {
+      "lemma": "split",
+      "display": "split",
+      "source": "NGSL",
+      "rank": 1936
+    },
+    {
+      "lemma": "sudden",
+      "display": "sudden",
+      "source": "NGSL",
+      "rank": 1940
+    },
+    {
+      "lemma": "bet",
+      "display": "bet",
+      "source": "NGSL",
+      "rank": 1958
+    },
+    {
+      "lemma": "retain",
+      "display": "retain",
+      "source": "NGSL",
+      "rank": 1959
+    },
+    {
+      "lemma": "efficient",
+      "display": "efficient",
+      "source": "NGSL",
+      "rank": 1969
+    },
+    {
+      "lemma": "ultimately",
+      "display": "ultimately",
+      "source": "NGSL",
+      "rank": 2020
+    },
+    {
+      "lemma": "entertainment",
+      "display": "entertainment",
+      "source": "NGSL",
+      "rank": 2034
+    },
+    {
+      "lemma": "slight",
+      "display": "slight",
+      "source": "NGSL",
+      "rank": 2042
+    },
+    {
+      "lemma": "specialist",
+      "display": "specialist",
+      "source": "NGSL",
+      "rank": 2063
+    },
+    {
+      "lemma": "sink",
+      "display": "sink",
+      "source": "NGSL",
+      "rank": 2105
+    },
+    {
+      "lemma": "hero",
+      "display": "hero",
+      "source": "NGSL",
+      "rank": 2108
+    },
+    {
+      "lemma": "steady",
+      "display": "steady",
+      "source": "NGSL",
+      "rank": 2111
+    },
+    {
+      "lemma": "disaster",
+      "display": "disaster",
+      "source": "NGSL",
+      "rank": 2117
+    },
+    {
+      "lemma": "heavily",
+      "display": "heavily",
+      "source": "NGSL",
+      "rank": 2119
+    },
+    {
+      "lemma": "terrorist",
+      "display": "terrorist",
+      "source": "NGSL",
+      "rank": 2121
+    },
+    {
+      "lemma": "underlie",
+      "display": "underlie",
+      "source": "NGSL",
+      "rank": 2130
+    },
+    {
+      "lemma": "incorporate",
+      "display": "incorporate",
+      "source": "NGSL",
+      "rank": 2134
+    },
+    {
+      "lemma": "sweep",
+      "display": "sweep",
+      "source": "NGSL",
+      "rank": 2136
+    },
+    {
+      "lemma": "sir",
+      "display": "sir",
+      "source": "NGSL",
+      "rank": 2138
+    },
+    {
+      "lemma": "pub",
+      "display": "pub",
+      "source": "NGSL",
+      "rank": 2141
+    },
+    {
+      "lemma": "transform",
+      "display": "transform",
+      "source": "NGSL",
+      "rank": 2174
+    },
+    {
+      "lemma": "trap",
+      "display": "trap",
+      "source": "NGSL",
+      "rank": 2184
+    },
+    {
+      "lemma": "adjust",
+      "display": "adjust",
+      "source": "NGSL",
+      "rank": 2208
+    },
+    {
+      "lemma": "overcome",
+      "display": "overcome",
+      "source": "NGSL",
+      "rank": 2222
+    },
+    {
+      "lemma": "interpret",
+      "display": "interpret",
+      "source": "NGSL",
+      "rank": 2232
+    },
+    {
+      "lemma": "shadow",
+      "display": "shadow",
+      "source": "NGSL",
+      "rank": 2239
+    },
+    {
+      "lemma": "dimension",
+      "display": "dimension",
+      "source": "NGSL",
+      "rank": 2250
+    },
+    {
+      "lemma": "infection",
+      "display": "infection",
+      "source": "NGSL",
+      "rank": 2252
+    },
+    {
+      "lemma": "ally",
+      "display": "ally",
+      "source": "NGSL",
+      "rank": 2266
+    },
+    {
+      "lemma": "alarm",
+      "display": "alarm",
+      "source": "NGSL",
+      "rank": 2271
+    },
+    {
+      "lemma": "disturb",
+      "display": "disturb",
+      "source": "NGSL",
+      "rank": 2272
+    },
+    {
+      "lemma": "sustain",
+      "display": "sustain",
+      "source": "NGSL",
+      "rank": 2273
+    },
+    {
+      "lemma": "resistance",
+      "display": "resistance",
+      "source": "NGSL",
+      "rank": 2293
+    },
+    {
+      "lemma": "bath",
+      "display": "bath",
+      "source": "NGSL",
+      "rank": 2294
+    },
+    {
+      "lemma": "attribute",
+      "display": "attribute",
+      "source": "NGSL",
+      "rank": 2300
+    },
+    {
+      "lemma": "ethnic",
+      "display": "ethnic",
+      "source": "NGSL",
+      "rank": 2365
+    },
+    {
+      "lemma": "forecast",
+      "display": "forecast",
+      "source": "NGSL",
+      "rank": 2369
+    },
+    {
+      "lemma": "rescue",
+      "display": "rescue",
+      "source": "NGSL",
+      "rank": 2381
+    },
+    {
+      "lemma": "incentive",
+      "display": "incentive",
+      "source": "NGSL",
+      "rank": 2385
+    },
+    {
+      "lemma": "resist",
+      "display": "resist",
+      "source": "NGSL",
+      "rank": 2396
+    },
+    {
+      "lemma": "dare",
+      "display": "dare",
+      "source": "NGSL",
+      "rank": 2401
+    },
+    {
+      "lemma": "barrier",
+      "display": "barrier",
+      "source": "NGSL",
+      "rank": 2402
+    },
+    {
+      "lemma": "counsel",
+      "display": "counsel",
+      "source": "NGSL",
+      "rank": 2407
+    },
+    {
+      "lemma": "architecture",
+      "display": "architecture",
+      "source": "NGSL",
+      "rank": 2427
+    },
+    {
+      "lemma": "burst",
+      "display": "burst",
+      "source": "NGSL",
+      "rank": 2436
+    },
+    {
+      "lemma": "privilege",
+      "display": "privilege",
+      "source": "NGSL",
+      "rank": 2437
+    },
+    {
+      "lemma": "glance",
+      "display": "glance",
+      "source": "NGSL",
+      "rank": 2460
+    },
+    {
+      "lemma": "aggressive",
+      "display": "aggressive",
+      "source": "NGSL",
+      "rank": 2467
+    },
+    {
+      "lemma": "silent",
+      "display": "silent",
+      "source": "NGSL",
+      "rank": 2474
+    },
+    {
+      "lemma": "profession",
+      "display": "profession",
+      "source": "NGSL",
+      "rank": 2487
+    },
+    {
+      "lemma": "fantastic",
+      "display": "fantastic",
+      "source": "NGSL",
+      "rank": 2492
+    },
+    {
+      "lemma": "twist",
+      "display": "twist",
+      "source": "NGSL",
+      "rank": 2500
+    },
+    {
+      "lemma": "gear",
+      "display": "gear",
+      "source": "NGSL",
+      "rank": 2513
+    },
+    {
+      "lemma": "diversity",
+      "display": "diversity",
+      "source": "NGSL",
+      "rank": 2561
+    },
+    {
+      "lemma": "stability",
+      "display": "stability",
+      "source": "NGSL",
+      "rank": 2576
+    },
+    {
+      "lemma": "mystery",
+      "display": "mystery",
+      "source": "NGSL",
+      "rank": 2593
+    },
+    {
+      "lemma": "regardless",
+      "display": "regardless",
+      "source": "NGSL",
+      "rank": 2610
+    },
+    {
+      "lemma": "scan",
+      "display": "scan",
+      "source": "NGSL",
+      "rank": 2611
+    },
+    {
+      "lemma": "trick",
+      "display": "trick",
+      "source": "NGSL",
+      "rank": 2617
+    },
+    {
+      "lemma": "hesitate",
+      "display": "hesitate",
+      "source": "NGSL",
+      "rank": 2631
+    },
+    {
+      "lemma": "differently",
+      "display": "differently",
+      "source": "NGSL",
+      "rank": 2650
+    },
+    {
+      "lemma": "envelope",
+      "display": "envelope",
+      "source": "NGSL",
+      "rank": 2656
+    },
+    {
+      "lemma": "wherever",
+      "display": "wherever",
+      "source": "NGSL",
+      "rank": 2662
+    },
+    {
+      "lemma": "panic",
+      "display": "panic",
+      "source": "NGSL",
+      "rank": 2693
+    },
+    {
+      "lemma": "vessel",
+      "display": "vessel",
+      "source": "NGSL",
+      "rank": 2699
+    },
+    {
+      "lemma": "storage",
+      "display": "storage",
+      "source": "NGSL",
+      "rank": 2707
+    },
+    {
+      "lemma": "filter",
+      "display": "filter",
+      "source": "NGSL",
+      "rank": 2719
+    },
+    {
+      "lemma": "probability",
+      "display": "probability",
+      "source": "NGSL",
+      "rank": 2732
+    },
+    {
+      "lemma": "stir",
+      "display": "stir",
+      "source": "NGSL",
+      "rank": 2740
+    },
+    {
+      "lemma": "darkness",
+      "display": "darkness",
+      "source": "NGSL",
+      "rank": 2780
+    },
+    {
+      "lemma": "registration",
+      "display": "registration",
+      "source": "NGSL",
+      "rank": 2783
+    },
+    {
+      "lemma": "ugly",
+      "display": "ugly",
+      "source": "NGSL",
+      "rank": 2789
+    },
+    {
+      "lemma": "faithfully",
+      "display": "faithfully",
+      "source": "NGSL",
+      "rank": 2791
+    }
+  ]
+}
